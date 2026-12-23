@@ -1,6 +1,8 @@
 # Solitaire
 
-Solitaire includes eight games for Mac, Windows and iPad.
+Solitaire is 100% free and open source. Play eight games on Mac, Windows and iPad.
+
+[Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
 
 ## Download Solitaire 1.0.0
 
@@ -38,16 +40,11 @@ The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app 
 
 The [overview](docs/index.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
 
-To publish after review, push the website to `main`. In GitHub **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/docs**, then save. Verify each public URL while signed out before using it.
+GitHub Pages publishes `/docs` from `main` with HTTPS enabled. Check the live pages after updates. The gallery shows five cards per design rendered with the Mac app’s SwiftUI `Face` view.
 
-| Destination | Expected GitHub Pages URL |
-| --- | --- |
-| Marketing | `https://mayest.github.io/Solitaire/` |
-| Support | `https://mayest.github.io/Solitaire/support.html` |
-| Privacy policy | `https://mayest.github.io/Solitaire/privacy.html` |
-| Windows | `https://mayest.github.io/Solitaire/windows.html` |
+In builds from this branch, open **About Solitaire** on Mac or Windows for the website, support and privacy links. On iPad, open **Solitaire Help → Online** or **About Solitaire**. These links require an internet connection. The game guides and tutorials still work offline.
 
-Before App Store submission, check support contact details and retention practices, link privacy and support from the Mac and iPad apps, and verify the App Store privacy answers against the shipping builds. Review both download pages when a release changes.
+Before App Store submission, check support contact details and retention practices and verify the App Store privacy answers against the shipping builds. Review both download pages when a release changes.
 
 ## Build and test
 

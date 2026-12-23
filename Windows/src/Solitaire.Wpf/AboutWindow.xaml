@@ -17,7 +17,13 @@
             <TextBlock TextWrapping="Wrap" Text="Solitaire is open source under the MIT License."/>
             <TextBlock Margin="0,8,0,16">
                 <Hyperlink Foreground="#83DFCA" NavigateUri="https://github.com/mayest/Solitaire"
-                           RequestNavigate="OpenRepository">github.com/mayest/Solitaire</Hyperlink>
+                           RequestNavigate="OpenLink">github.com/mayest/Solitaire</Hyperlink>
+            </TextBlock>
+            <TextBlock Margin="0,0,0,16" TextWrapping="Wrap">
+                <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/" RequestNavigate="OpenLink">Website</Hyperlink> ·
+                <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/windows.html" RequestNavigate="OpenLink">Windows</Hyperlink> ·
+                <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/support.html" RequestNavigate="OpenLink">Support</Hyperlink> ·
+                <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/privacy.html" RequestNavigate="OpenLink">Privacy Policy</Hyperlink>
             </TextBlock>
             <Expander Header="MIT License" Foreground="#F4F1E9">
                 <TextBox x:Name="LicenseText" IsReadOnly="True" TextWrapping="Wrap" Height="168"

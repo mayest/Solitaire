@@ -23,13 +23,13 @@ public partial class AboutWindow : Window
 
     void CloseDialog(object sender, RoutedEventArgs e) => Close();
 
-    void OpenRepository(object sender, RequestNavigateEventArgs e)
+    void OpenLink(object sender, RequestNavigateEventArgs e)
     {
         e.Handled = true;
         try { Process.Start(new ProcessStartInfo(e.Uri.AbsoluteUri) { UseShellExecute = true }); }
         catch (System.ComponentModel.Win32Exception)
         {
-            MessageBox.Show(this, $"Open {e.Uri} in your browser to view the source.", Title);
+            MessageBox.Show(this, $"Open {e.Uri} in your browser.", Title);
         }
     }
 }

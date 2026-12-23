@@ -130,6 +130,14 @@ struct PadHelp: View {
   private static let topics = (try? Topic.load()) ?? []
   init(page: String) { _path = State(initialValue: page.isEmpty ? [] : [page]) }
 
+  private var websiteLinks: some View {
+    Group {
+      Link("Website", destination: URL(string: "https://mayest.github.io/Solitaire/")!)
+      Link("Support", destination: URL(string: "https://mayest.github.io/Solitaire/support.html")!)
+      Link("Privacy Policy", destination: URL(string: "https://mayest.github.io/Solitaire/privacy.html")!)
+    }
+  }
+
   private var done: some ToolbarContent {
     ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
   }
@@ -157,6 +165,9 @@ struct PadHelp: View {
             }
           }
         }
+        if search.isEmpty || "Website Support Privacy Policy".localizedCaseInsensitiveContains(search) {
+          Section("Online") { websiteLinks }
+        }
       }
       .overlay { if Self.topics.isEmpty { Text("Couldn’t load the guide.") } }
       .searchable(text: $search, prompt: "Search rules, tips and designs")
@@ -165,6 +176,7 @@ struct PadHelp: View {
         if let topic = Self.topics.first(where: { $0.id == id }) {
           ScrollView {
             VStack(alignment: .leading, spacing: 20) {
+              if id == "about" { websiteLinks }
               ForEach(topic.sections.indices, id: \.self) { i in
                 let section = topic.sections[i]
                 VStack(alignment: .leading, spacing: 6) {

@@ -26,6 +26,22 @@ import XCTest
     button.tap()
   }
 
+  func testOnlineHelpLinks() {
+    tap("How to play")
+    let back = app.navigationBars.buttons.firstMatch
+    XCTAssertTrue(back.waitForExistence(timeout: 4))
+    back.tap()
+    let search = app.searchFields.firstMatch
+    XCTAssertTrue(search.waitForExistence(timeout: 4))
+    search.tap()
+    search.typeText("Privacy")
+    for label in ["Website", "Support", "Privacy Policy"] {
+      let link = app.descendants(matching: .any)[label].firstMatch
+      XCTAssertTrue(link.waitForExistence(timeout: 4), label)
+      XCTAssertTrue(link.isHittable, label)
+    }
+  }
+
   func testCelebrationHelp() {
     tap("How to play")
     let back = app.navigationBars.buttons.firstMatch

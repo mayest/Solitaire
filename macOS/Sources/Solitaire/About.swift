@@ -48,6 +48,11 @@ struct AboutSolitaire: View {
           VStack(alignment: .leading, spacing: 6) {
             Text("© 2026 Tim Mayes")
             Text("Solitaire is distributed under the MIT License.")
+            HStack(spacing: 16) {
+              Link("Website", destination: URL(string: "https://mayest.github.io/Solitaire/")!)
+              Link("Support", destination: URL(string: "https://mayest.github.io/Solitaire/support.html")!)
+              Link("Privacy Policy", destination: URL(string: "https://mayest.github.io/Solitaire/privacy.html")!)
+            }.foregroundStyle(.mint)
             Link(
               "github.com/mayest/Solitaire",
               destination: URL(string: "https://github.com/mayest/Solitaire")!
