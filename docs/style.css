@@ -67,7 +67,7 @@ td{white-space:nowrap}
 @media(max-width:740px){
 .bar,.hero{flex-direction:column;gap:16px}
 .bar{font-size:14px;padding:16px 0}
-nav{gap:5vw}
+nav{gap:clamp(9px,3vw,22px);flex-wrap:wrap;justify-content:center}
 .hero{padding:38px 0 48px;text-align:center;gap:46px}
 .hero>div:first-child{width:100%}
 .hero p{margin:auto}
@@ -79,7 +79,7 @@ nav{gap:5vw}
 h3{font-size:22px}
 article p,table{font-size:15px}
 }
-@media(max-width:365px){.grid{grid-template-columns:1fr}nav{gap:12px}td{white-space:normal}}
+@media(max-width:365px){.grid{grid-template-columns:1fr}nav{gap:9px;font-size:13px}td{white-space:normal}}
 
 .hero .free{color:var(--gold);margin-bottom:12px;font-weight:650}
 .hero p a{color:inherit;text-decoration-color:var(--gold);font-weight:inherit}

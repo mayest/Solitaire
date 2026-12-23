@@ -2,7 +2,7 @@
 
 Solitaire is 100% free and open source. Play eight games on Mac, Windows and iPad.
 
-[Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
+[Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Mac](https://mayest.github.io/Solitaire/mac.html) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
 
 ## Download Solitaire 1.0.0
 
@@ -38,13 +38,18 @@ The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app 
 
 ## Website
 
-The [overview](docs/index.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
+The [overview](docs/index.html), [Mac guide](docs/mac.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
 
 GitHub Pages publishes `/docs` from `main` with HTTPS enabled. Check the live pages after updates. The gallery shows five cards per design rendered with the Mac app’s SwiftUI `Face` view.
 
 In builds from this branch, open **About Solitaire** on Mac or Windows for the website, support and privacy links. On iPad, open **Solitaire Help → Online** or **About Solitaire**. These links require an internet connection. The game guides and tutorials still work offline.
 
-Before App Store submission, check support contact details and retention practices and verify the App Store privacy answers against the shipping builds. Review both download pages when a release changes.
+### Store release checklist
+
+- Before submission, check support contact details and retention practices and verify the privacy answers against the shipping builds.
+- When the Mac App Store listing is live, update the Mac download links in this README and [the Mac guide](docs/mac.html) to the verified listing.
+- When the Microsoft Store listing is live, update the Windows download links in this README and [the Windows guide](docs/windows.html) to the verified listing.
+- For each launch, update the homepage and support instructions. Keep signing warnings specific to direct downloads and verify the published links while signed out.
 
 ## Build and test
 
