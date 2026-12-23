@@ -34,6 +34,21 @@ The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app 
 | [Windows](Windows/) | Native WPF app, tests, installer and [build instructions](Windows/README.md) |
 | [Shared](Shared/) | Card artwork, tutorials, Help topics, shuffle conventions and reference deals |
 
+## Website
+
+The [overview](docs/index.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
+
+To publish after review, push the website to `main`. In GitHub **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/docs**, then save. Verify each public URL while signed out before using it.
+
+| Destination | Expected GitHub Pages URL |
+| --- | --- |
+| Marketing | `https://mayest.github.io/Solitaire/` |
+| Support | `https://mayest.github.io/Solitaire/support.html` |
+| Privacy policy | `https://mayest.github.io/Solitaire/privacy.html` |
+| Windows | `https://mayest.github.io/Solitaire/windows.html` |
+
+Before App Store submission, check support contact details and retention practices, link privacy and support from the Mac and iPad apps, and verify the App Store privacy answers against the shipping builds. Review both download pages when a release changes.
+
 ## Build and test
 
 Clone the whole repository. Each platform needs files in `Shared` and the root license. Start each block at the repository root.
