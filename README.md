@@ -9,6 +9,14 @@ Solitaire includes eight games for Mac, Windows and iPad.
 
 See the [installation instructions, signing notices and checksums](https://github.com/mayest/Solitaire/releases/tag/v1.0.0). The [iPad version](iPad/README.md) currently requires Xcode.
 
+## Bug Reports and Contributions
+
+Solitaire is provided as a free, open-source application under the MIT License. You are welcome to download, modify, fork and redistribute it in accordance with that license.
+
+Bug reports are welcome through [GitHub Issues](https://github.com/mayest/Solitaire/issues). Please include your operating system, application version, the game you were playing and steps to reproduce the problem. If applicable, include the deal number.
+
+This project is independently maintained and does not currently accept pull requests.
+
 ## Playing Solitaire
 
 Choose a numbered deal, ask for a hint or follow a guided lesson. Each game saves its own board, undo history, clock and results locally. You can switch among 14 face and back designs during play. Rules, strategies and tutorials work offline.
