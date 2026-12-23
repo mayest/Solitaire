@@ -1,0 +1,90 @@
+.build/
+.swiftpm/
+*.app/
+.DS_Store
+
+# Local sessions and developer settings
+session.json
+playtest.json
+xcuserdata/
+.env*
+
+# Visual Studio and .NET build output
+.vs/
+*.suo
+*.user
+Windows/**/[Bb]in/
+Windows/**/[Oo]bj/
+Windows/**/TestResults/
+
+# Windows game state and atomic-write remnants, at any depth
+session.json.*
+playtest.json.*
+last-kind.txt
+playtest-kind.txt
+
+# Local card back crops
+custom-back.png
+playtest-back.png
+
+# Windows design preferences and atomic-write remnants
+card-designs.json
+card-designs.json.*
+custom-back.png.*
+
+# Local Xcode products, signing material and device exports
+DerivedData/
+*.xcresult/
+*.xcarchive/
+*.xcappdata/
+*.mobileprovision
+*.p12
+*.ipa
+iPad/build/
+
+# Local editors, operating systems and test output
+.idea/
+.vscode/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+._*
+*.log
+*.tmp
+*.bak
+*.xcuserstate
+*.xcsettings
+*.dSYM/
+*.profraw
+*.profdata
+*.xccheckout
+*.moved-aside
+*.xcworkspace/xcuserdata/
+*.dmg
+*.pkg
+*.appinstaller
+*.msi
+*.nupkg
+*.trx
+*.coverage
+*.coveragexml
+*.DotSettings.user
+*.pubxml.user
+artifacts/
+__pycache__/
+*.pyc
+
+# Signing, service credentials and local overrides
+*.cer
+*.pfx
+*.pem
+*.key
+*.p8
+*.provisionprofile
+*.local.xcconfig
+*.local.json
+*.local.props
+secrets.json
+credentials.json
+*.publishsettings

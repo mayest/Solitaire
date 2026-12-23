@@ -1,0 +1,96 @@
+{
+  "game": "Golf",
+  "deal": 8,
+  "goal": "Remove all 35 cards from the seven columns. Play one higher or lower than the waste, regardless of suit.",
+  "summary": "You cleared nine cards with just two draws. In Golf an ace connects only to a two and a king only to a queen.",
+  "steps": [
+    {
+      "title": "Start above the jack",
+      "action": "Click Q♣ in column 5 to play on J♦.",
+      "why": "The queen is one rank higher than the jack on the waste. Only the bottom card of each column can play.",
+      "source": "c5",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Turn around",
+      "action": "Click J♥ in column 2 to play on Q♣.",
+      "why": "Go down to the jack of hearts. It will let you play the ten that the queen uncovered.",
+      "source": "c2",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Follow the ten",
+      "action": "Click 10♥ in column 5 to play on J♥.",
+      "why": "The ten is one lower than the jack. Notice which card will be exposed next.",
+      "source": "c5",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Keep the chain going",
+      "action": "Click 9♣ in column 5 to play on 10♥.",
+      "why": "Play the nine. You have cleared four cards without spending any of your sixteen draws.",
+      "source": "c5",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Draw a fresh card",
+      "action": "Click the stock to turn up J♠.",
+      "why": "No exposed eight or ten fits. Draw one card from the stock to change the waste.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Draw again if needed",
+      "action": "Click the stock to turn up 2♦.",
+      "why": "There is no exposed ten or queen. It is fine to draw twice, but you get only one pass.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Choose a three",
+      "action": "Click 3♥ in column 4 to play on 2♦.",
+      "why": "Either three fits. Take the heart first so the spade remains available after the four.",
+      "source": "c4",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Climb to four",
+      "action": "Click 4♥ in column 2 to play on 3♥.",
+      "why": "The four of hearts follows the three. Look for a way back down through the other three.",
+      "source": "c2",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Use the second three",
+      "action": "Click 3♠ in column 6 to play on 4♥.",
+      "why": "Change direction. The three of spades lets you reach a two, even though you just played a three.",
+      "source": "c6",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Plan for the ace",
+      "action": "Click 2♠ in column 3 to play on 3♠.",
+      "why": "The ace on the right needs a two. Play the two now so you can clear that ace next.",
+      "source": "c3",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Stop at the ace",
+      "action": "Click A♣ in column 7 to play on 2♠.",
+      "why": "Golf does not wrap from ace to king. Only another two could continue this chain.",
+      "source": "c7",
+      "target": "w",
+      "count": 1
+    }
+  ]
+}

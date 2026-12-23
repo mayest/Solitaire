@@ -1,0 +1,88 @@
+{
+  "game": "Yukon",
+  "deal": 1,
+  "goal": "Build up by suit on the foundations. On the table, only the first card of a moving group must fit.",
+  "summary": "You moved groups that were out of order. Plan around the first face-up card and save spaces for kings.",
+  "steps": [
+    {
+      "title": "Take an unordered group",
+      "action": "Move 7♠ and the 4 cards below it from column 3 to 8♦ in column 1.",
+      "why": "Grab the seven just below the backs. All four followers travel with it, even though they are out of order.",
+      "source": "c3",
+      "target": "c1",
+      "count": 5
+    },
+    {
+      "title": "Start clubs",
+      "action": "Move A♣ from column 1 to the club foundation.",
+      "why": "Only a single bottom card can go home. Removing this ace leaves a black two available.",
+      "source": "c1",
+      "target": "h4",
+      "count": 1
+    },
+    {
+      "title": "Move a buried ace",
+      "action": "Move A♥ and the 4 cards below it from column 2 to 2♠ in column 1.",
+      "why": "The ace cannot go home with cards attached. It can travel onto the two and reveal a hidden card.",
+      "source": "c2",
+      "target": "c1",
+      "count": 5
+    },
+    {
+      "title": "Move the whole stack",
+      "action": "Move 7♠ and the 8 cards below it from column 1 to 8♥ in column 2.",
+      "why": "Start at the black seven again. A red eight can take it and all eight followers.",
+      "source": "c1",
+      "target": "c2",
+      "count": 9
+    },
+    {
+      "title": "Free a queen",
+      "action": "Move 7♣ from column 5 to 8♦ in column 1.",
+      "why": "The black seven fits the red eight in the first column. That leaves a black queen ready for a jack.",
+      "source": "c5",
+      "target": "c1",
+      "count": 1
+    },
+    {
+      "title": "Separate a group",
+      "action": "Move J♦ and the 7 cards below it from column 2 to Q♣ in column 5.",
+      "why": "You can start at any face-up card. Take the red jack and leave the seven behind.",
+      "source": "c2",
+      "target": "c5",
+      "count": 8
+    },
+    {
+      "title": "Build on a king",
+      "action": "Move Q♣ and the 8 cards below it from column 5 to K♦ in column 6.",
+      "why": "The black queen fits the red king even with a mixed group below her. This frees a red queen.",
+      "source": "c5",
+      "target": "c6",
+      "count": 9
+    },
+    {
+      "title": "Use the new queen",
+      "action": "Move J♣ and the 2 cards below it from column 4 to Q♥ in column 5.",
+      "why": "Move the black jack and the cards below it. Look for a red six that can land on a black seven.",
+      "source": "c4",
+      "target": "c5",
+      "count": 3
+    },
+    {
+      "title": "Move twelve at once",
+      "action": "Move 6♥ and the 11 cards below it from column 6 to 7♣ in column 1.",
+      "why": "There is no free-cell limit here. Choose the six of hearts and let all eleven followers travel.",
+      "source": "c6",
+      "target": "c1",
+      "count": 12
+    },
+    {
+      "title": "Choose the right nine",
+      "action": "Move 9♣ and the card below it from column 5 to 10♥ in column 6.",
+      "why": "Starting at the black nine leaves the jack behind. Only kings can lead into an empty column.",
+      "source": "c5",
+      "target": "c6",
+      "count": 2
+    }
+  ]
+}

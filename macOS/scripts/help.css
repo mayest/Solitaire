@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; --accent: #006757; --panel: #e8f5f0; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #83dfc3; --panel: #183831; }
+}
+body { font: 15px/1.5 -apple-system, sans-serif; margin: 0; }
+main { max-width: 48em; margin: auto; padding: 24px 7% 36px; }
+h1 { font: 600 2em Georgia, serif; margin: .6em 0; }
+h2 { font-size: 1.15em; margin: 1.5em 0 .25em; }
+p { margin: .3em 0 1em; }
+a { color: var(--accent); text-underline-offset: .18em; }
+ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px,1fr)); list-style: none; padding: 0; gap: .5em; }
+li a, aside { background: var(--panel); border-radius: 8px; padding: .65em .8em; display: block; }
+table { width: 100%; border-collapse: collapse; }
+th,td { text-align: left; padding: .5em; border-bottom: 1px solid #8886; }
+td { white-space: nowrap; }
+footer { margin-top: 2em; padding-top: 1em; border-top: 1px solid #8886; line-height: 2; }

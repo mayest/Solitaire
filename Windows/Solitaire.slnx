@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Solitaire.Core/Solitaire.Core.csproj" />
+    <Project Path="src/Solitaire.Wpf/Solitaire.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Solitaire.VisualChecks/Solitaire.VisualChecks.csproj" />
+    <Project Path="tests/Solitaire.Core.Tests/Solitaire.Core.Tests.csproj" />
+  </Folder>
+</Solution>

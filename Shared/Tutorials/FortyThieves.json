@@ -1,0 +1,112 @@
+{
+  "game": "Forty Thieves",
+  "deal": 2,
+  "goal": "Send two decks to eight foundations. Move one card at a time and build down in the same suit.",
+  "summary": "You cleared a space and built two suited piles. Protect a spare column so you can reach buried aces and twos.",
+  "steps": [
+    {
+      "title": "Choose a diamond pile",
+      "action": "Move A♦ from column 1 to the left diamond foundation.",
+      "why": "There are two copies of every card. Start the left diamond pile and leave the other for the second ace.",
+      "source": "c1",
+      "target": "h3",
+      "count": 1
+    },
+    {
+      "title": "Start clubs",
+      "action": "Move A♣ from column 6 to the left club foundation.",
+      "why": "This ace opens another suit. Cards sent home stay there, so check whether you still need higher cards on the table.",
+      "source": "c6",
+      "target": "h4",
+      "count": 1
+    },
+    {
+      "title": "Match the suit",
+      "action": "Move 9♠ from column 9 to 10♠ in column 7.",
+      "why": "A spade must land on a spade exactly one rank higher. Even a perfect pair cannot move together.",
+      "source": "c9",
+      "target": "c7",
+      "count": 1
+    },
+    {
+      "title": "Inspect the stock",
+      "action": "Click the stock to turn up 10♣.",
+      "why": "You get one pass through 64 cards. Try to find a place for the waste card before covering it.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Work toward a space",
+      "action": "Move 6♣ from column 1 to 7♣ in column 4.",
+      "why": "The club six fits the club seven. Look at the low card it uncovers in the first column.",
+      "source": "c1",
+      "target": "c4",
+      "count": 1
+    },
+    {
+      "title": "Release another ace",
+      "action": "Move A♥ from column 1 to the left heart foundation.",
+      "why": "Sending the heart ace home leaves just one card in column 1. A space is now within reach.",
+      "source": "c1",
+      "target": "h2",
+      "count": 1
+    },
+    {
+      "title": "Clear a column",
+      "action": "Move 7♣ from column 1 to 8♣ in column 10.",
+      "why": "The seven can land on the eight. The empty column can take any single playable card.",
+      "source": "c1",
+      "target": "c10",
+      "count": 1
+    },
+    {
+      "title": "Rescue the waste card",
+      "action": "Move 10♣ from the waste to column 1.",
+      "why": "Use the space for the ten. A lower club from the stock could go on top of it.",
+      "source": "w",
+      "target": "c1",
+      "count": 1
+    },
+    {
+      "title": "Build a suited sequence",
+      "action": "Move 6♣ from column 4 to 7♣ in column 10.",
+      "why": "Moving the six onto the seven leaves another club seven exposed. Remember that the two copies are separate cards.",
+      "source": "c4",
+      "target": "c10",
+      "count": 1
+    },
+    {
+      "title": "Draw with a plan",
+      "action": "Click the stock to turn up 9♣.",
+      "why": "Now look at the waste and the column you just started. The ranks are consecutive.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Use the new stack",
+      "action": "Move 9♣ from the waste to 10♣ in column 1.",
+      "why": "The nine fits the ten. Moving it now prevents it from being buried in the waste.",
+      "source": "w",
+      "target": "c1",
+      "count": 1
+    },
+    {
+      "title": "Look across the table",
+      "action": "Click the stock to turn up 6♠.",
+      "why": "The six of spades needs a seven of spades. Check the bottom cards before drawing again.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Save a draw",
+      "action": "Move 6♠ from the waste to 7♠ in column 5.",
+      "why": "The seven in column 5 takes this six. When the stock ends you can keep playing, but there is no recycle.",
+      "source": "w",
+      "target": "c5",
+      "count": 1
+    }
+  ]
+}

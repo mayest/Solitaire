@@ -1,0 +1,426 @@
+[
+  {
+    "id": "start",
+    "title": "Getting started",
+    "sections": [
+      {
+        "heading": "Choose a game",
+        "text": "Open Game Library and choose a tile. Try Golf for a quick game, Klondike to learn foundations or one-suit Spider to practice moving runs."
+      },
+      {
+        "heading": "Show Me How to Play",
+        "text": "Open Game Library and choose Show Me How to Play for a step-by-step walkthrough. Each lesson explains the opening moves of a sample deal and why they help. Follow the gold outlines to make each move yourself, choose Show Me to watch one move or choose Auto Play to watch the whole lesson. Your own deal and statistics stay unchanged."
+      },
+      {
+        "heading": "Read the table",
+        "text": "The main columns or layout form the tableau. The stock holds cards to draw. Its face-up discard pile is the waste. Foundations are the piles you build by suit, starting with an ace. A run is a sequence you can move together."
+      },
+      {
+        "heading": "Make your first move",
+        "text": "Drag a card to a legal destination or select the card and then its destination. To move a group, start with the exposed edge of its first card. Use Undo to explore another move."
+      },
+      {
+        "heading": "Dropping cards",
+        "text": "Mint outlines show legal destinations. The destination turns gold when you can release, even a little outside its edge. Drag a run by its first card."
+      },
+      {
+        "heading": "Hints",
+        "text": "Choose Hint repeatedly to cycle through legal suggestions. A hint shows a possible play and cannot guarantee a win."
+      },
+      {
+        "heading": "Quit and pick up where you left off",
+        "text": "Quit Solitaire to save your game automatically. The next time you open the app, you’ll see the same cards where you left them. If you’ve already made a move, the clock resumes as soon as the table is active. Choose Pause if you need more time before playing."
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "title": "Game Library and deals",
+    "sections": [
+      {
+        "heading": "Switching games",
+        "text": "Open Game Library to see layouts, difficulty, win rates and current deals. Choose a tile to play. Switching stops the previous clock and keeps your place, undo history and results."
+      },
+      {
+        "heading": "Choose a numbered deal",
+        "text": "New Deal shuffles the cards. Restart Deal retries the current layout. Choose Deal accepts numbers from 1 to 999999. Use the same game, number and Spider suit count to repeat a layout. Some deals may be unwinnable."
+      },
+      {
+        "heading": "Follow a numbered example",
+        "text": "Some game guides suggest opening moves for a particular deal. For example, choose Golf, open Choose Deal and enter 8 to follow the Golf guide. These are regular games that count toward your statistics. To follow a guided lesson without affecting your record, choose Show Me How to Play."
+      },
+      {
+        "heading": "Restarting or replacing a deal",
+        "text": "Confirming a restart or replacement after your first move records a loss, even if you undid every move. Unplayed deals do not count."
+      },
+      {
+        "heading": "Ending a game",
+        "text": "Choose End Game beside the pause button to clear the table. After your first move, you’ll be asked to confirm a loss. Clearing an unplayed deal or a finished win adds no result. The table stays empty until you deal again. To save your place instead, quit Solitaire or switch games."
+      }
+    ]
+  },
+  {
+    "id": "tutorials",
+    "title": "Show Me How to Play",
+    "sections": [
+      {
+        "heading": "Start a guided tutorial",
+        "text": "Open Game Library, choose Show Me How to Play and pick any game. Each lesson starts with a fixed deal. Your own game, clock and statistics stay untouched."
+      },
+      {
+        "heading": "Try a move",
+        "text": "Read the explanation and follow the gold outlines. Make the move yourself or choose Show Me for a demonstration. A different legal move leaves you on the same step."
+      },
+      {
+        "heading": "Control the lesson",
+        "text": "Previous rewinds one step. Next plays the move immediately. Auto Play demonstrates moves in sequence. Pause to study the position or Start Over to replay the opening."
+      },
+      {
+        "heading": "Return to play",
+        "text": "Choose Exit Tutorial to return to your own deal. Tutorial moves never enter your history."
+      }
+    ]
+  },
+  {
+    "id": "freecell",
+    "title": "FreeCell",
+    "sections": [
+      {
+        "heading": "The goal",
+        "text": "Move all 52 cards to the four foundations at the top right. Start each suit with its ace, then add the 2 through king in order. A card on a foundation stays there unless you undo the move."
+      },
+      {
+        "heading": "Building columns",
+        "text": "Only the bottom, fully exposed card of a column is free. Place it on a card one rank higher of the opposite color. For example, put a black 6 on a red 7. Any card can start an empty column. The four free cells at the top left each hold one card temporarily."
+      },
+      {
+        "heading": "Moving cards",
+        "text": "Drag a card onto a pile, or {select} it and then {select} a highlighted destination. {Select} the same card again after a moment to cancel. {Double} to try the foundation first, followed by a matching column, a free cell and finally an empty column. Hint cycles through legal suggestions. A hint can’t guarantee a win."
+      },
+      {
+        "heading": "Moving a run",
+        "text": "Grab the exposed strip of the first card in a descending, alternating sequence. With two free cells you can move three cards by temporarily parking two. Each empty column doubles that capacity. Leave the destination out when counting empty columns. With two cells and one spare column you can move six cards."
+      },
+      {
+        "heading": "A plan for the first few moves",
+        "text": "Locate the aces and twos. Work out where to put the cards covering one of them before filling a cell. Try to clear a short column early and keep it open for moving long runs. Check whether a red 5 is still needed to hold a black 4 before sending it home."
+      },
+      {
+        "heading": "Automatic play",
+        "text": "After a move, automatic play sends exposed aces and twos home. Higher cards follow when both opposite-color foundations have reached the preceding rank. Use Auto-move safe cards to change this. Finish Game appears when all remaining cards can safely go home. Undo reverses the whole turn including automatic moves."
+      }
+    ]
+  },
+  {
+    "id": "klondike",
+    "title": "Klondike",
+    "sections": [
+      {
+        "heading": "Your first game",
+        "text": "Your goal is to move every card to the four piles at the upper right, called foundations. Each suit has its own pile. Start with an ace, then add the 2, 3 and so on up to the king. For example, put the ace of hearts on ♥, then the 2 of hearts on top."
+      },
+      {
+        "heading": "Try deal #157036",
+        "text": "Before your first move, open Choose Deal and enter 157036. {Double} the ace of diamonds in the last column. Then drag the red 10 from column 5 onto the black jack in column 1. Move the black 5 in column 6 onto the red 6 in column 2. You’ve uncovered three cards. This is a regular deal, so replacing an active game to try it counts as a loss."
+      },
+      {
+        "heading": "1. Look at the seven columns",
+        "text": "These columns are the tableau. Only face-up cards can move. Look for a free ace at the bottom of a column. {Double} it to send it home. You can also drag it there, or {select} the card and then its highlighted destination."
+      },
+      {
+        "heading": "2. Uncover a hidden card",
+        "text": "Build down by one rank, alternating red and black. For example, drag a red 6 onto a black 7. If this uncovers a face-down card, it flips over automatically. A queen goes on a king, a jack on a queen, and a 10 on a jack. Aces are low."
+      },
+      {
+        "heading": "3. Move a group",
+        "text": "If a black 5 is already on that red 6, grab the visible strip of the 6 to move both onto the black 7. You can move any face-up run this way. Only a king, alone or leading a run, can fill an empty column marked K."
+      },
+      {
+        "heading": "4. Draw when you need more cards",
+        "text": "{Select} the stock at the upper left to turn one card onto the waste pile beside it. Only the top waste card is playable. Move it to a column or foundation to reveal the card beneath. When the stock runs out, {select} the circular arrow to turn the waste back over. You can make unlimited passes. Each draw or recycle counts as one move."
+      },
+      {
+        "heading": "5. Finish the game",
+        "text": "Keep uncovering cards and building the foundations until all 52 are home. You may bring a top foundation card back onto a matching column. Finish Game appears when the stock is empty, no face-down cards remain in the columns and the remaining moves home are safe."
+      },
+      {
+        "heading": "When you get stuck",
+        "text": "Try to uncover a hidden card before drawing. A red 6 in a column may reveal a card when moved, while the same rank in the waste won’t uncover that column. Plan which king will fill a space before clearing it. Cycling through an unchanged waste brings back the same cards. Try Hint, Undo or a different move."
+      },
+      {
+        "heading": "Shortcuts and automatic moves",
+        "text": "{Double} tries the foundation first, then a matching column. Automatic foundation moves start off in Klondike. Enable Auto-move safe cards to send safe cards home after a move or draw. Undo also reverses any flips and automatic moves."
+      }
+    ]
+  },
+  {
+    "id": "spider",
+    "title": "Spider",
+    "sections": [
+      {
+        "heading": "The goal",
+        "text": "Build eight runs of 13 cards, each in one suit, from king down to ace. A complete run at the bottom of a column moves to a K–A space automatically. Leave the aces in play until their runs are complete."
+      },
+      {
+        "heading": "Your first moves",
+        "text": "Start with one suit. There are 104 cards, so you’ll see several copies of each rank. The ten columns start with just the bottom card face up. Put a 5 on a 6, a 6 on a 7 and so on. Moving the last face-up card turns over the card underneath."
+      },
+      {
+        "heading": "Try deal #1",
+        "text": "The first Spider game opens on this deal. Counting from the left, drag the 5 in column 5 onto the 6 in column 2. Grab the exposed strip of that 6 and move both cards onto the 7 in column 3. Now move the 7 and its run onto the 8 in column 6. You’ve revealed three cards and built 8–7–6–5. To replay, choose one suit and enter 1 in Choose Deal."
+      },
+      {
+        "heading": "Playing a run",
+        "text": "Drag from the highest card you want to move, or {select} it and then a highlighted destination. {Double} to try a legal destination. A group can move only if every card is face up, in the same suit, and one rank lower than the card above it. An empty column accepts any single card or movable run."
+      },
+      {
+        "heading": "Dealing another row",
+        "text": "{Select} the stock at the upper left to add one face-up card to each column. Five rows are available. Fill every empty column first. Each row counts as one move. There’s no redeal after the fifth row. Undo reverses a whole move, including any reveals or completed runs."
+      },
+      {
+        "heading": "Two or four suits",
+        "text": "Use New Spider Deal to choose a difficulty. New Deal keeps the current suit count. With multiple suits you can put a 5♥ on a 6♠, but those two cards can’t move together. Try to put the 5♥ on a 6♥ instead. The same deal number and suit count always give the same layout."
+      },
+      {
+        "heading": "Strategy",
+        "text": "Expose hidden cards before dealing. When two moves look equally useful, choose the one that uncovers a card or frees a column. Keep an empty column available to separate mixed suits. Before dealing, fill it by splitting a run you can rebuild later. A king can move only to an empty space, so plan where to park it. Hint cycles through suggestions."
+      },
+      {
+        "heading": "Tracking progress",
+        "text": "The counter shows completed runs out of eight. Statistics keeps Spider results separate and lets you filter by suit count. Changing difficulty starts another deal and asks before recording a loss on a game you’ve started."
+      }
+    ]
+  },
+  {
+    "id": "pyramid",
+    "title": "Pyramid",
+    "sections": [
+      {
+        "heading": "Clear the pyramid",
+        "text": "Remove all 28 cards in the pyramid. The stock and waste can have cards left. A card is free when neither of the two cards below it overlaps it. Darkened cards are still covered."
+      },
+      {
+        "heading": "Make 13",
+        "text": "{Select} two free cards or drag one onto the other. The pairs are ace + queen, 2 + jack, 3 + 10, 4 + 9, 5 + 8 and 6 + 7. A king is worth 13 by itself. {Select} it once. Suits and colors don’t matter. {Select} a selected card again to cancel."
+      },
+      {
+        "heading": "Try deal #1",
+        "text": "{Select} the 9 at the far left of the bottom row, then the 4 at the far right. Match the 5 and 8 in the middle. That exposes a king. Remove it and the other free king. Draw a 3 from the stock and match it with the newly uncovered 10."
+      },
+      {
+        "heading": "Use the stock",
+        "text": "{Select} the face-down deck below the pyramid to turn a card onto the waste. Its top card is available for a pair or a lone king. Removing it reveals the card underneath. When the deck is empty, {select} the circular arrow to turn the waste back over. You get three passes in all."
+      },
+      {
+        "heading": "Strategy",
+        "text": "When two cards could make the same pair, look at what each would uncover. Prefer a move that frees a card right away. Watch for a card whose last possible partner is trapped above it. Try Undo to save a different partner, or Hint for a legal move."
+      }
+    ]
+  },
+  {
+    "id": "tripeaks",
+    "title": "TriPeaks",
+    "sections": [
+      {
+        "heading": "Clear all three peaks",
+        "text": "Remove the 28 cards in the three peaks before you run out of plays. The bottom row starts face up. Removing both cards beneath a face-down card turns it over."
+      },
+      {
+        "heading": "Go up or down by one",
+        "text": "{Select} a face-up card one rank above or below the top waste card, or drag it onto the waste. It becomes the new top card. You can reverse direction at any time. An ace connects to both a king and a 2. Ignore suits and colors."
+      },
+      {
+        "heading": "Try deal #1",
+        "text": "Start with the 3 on the waste. {Select} the far-right 4 and then the 5. {Select} the stock for a 10. Now play the 9, either 10, the jack and the other 10. You’ve cleared four more cards without drawing again."
+      },
+      {
+        "heading": "Drawing and winning",
+        "text": "{Select} the stock for another card when you need one. There’s only one pass, but you may keep playing after the last draw. You win when all three peaks are gone, even if cards remain in the stock."
+      },
+      {
+        "heading": "Strategy",
+        "text": "Trace a chain before you play. If two cards have the same rank, choose the one that will uncover a card or open a path to a peak. Try to clear adjacent cards. A long chain saves draws. Undo lets you try a different path. Hint cycles through available moves."
+      }
+    ]
+  },
+  {
+    "id": "yukon",
+    "title": "Yukon",
+    "sections": [
+      {
+        "heading": "Bring all 52 cards home",
+        "text": "All the cards are in seven columns. There’s no stock. Move exposed aces to the four suit spaces at the top, then build each suit up to king. Only the bottom card of a column can go home. Cards stay there."
+      },
+      {
+        "heading": "Move a whole group",
+        "text": "Drag any face-up card onto a bottom card one rank higher and of the opposite color. Everything below the card you grab travels with it, even if those cards are out of order. You can also {select} the card and then a highlighted destination. Only a king, alone or leading a group, can fill a space."
+      },
+      {
+        "heading": "Try deal #1",
+        "text": "In the third column from the left, grab the thin strip of the 7♠, just below the face-down cards. Drag it onto the 8♦ in the first column. Four more cards travel with the seven and a hidden card flips over. Now {double} the A♣ at the bottom of the first column to send it home."
+      },
+      {
+        "heading": "Plan a reveal",
+        "text": "Look at the first face-up card in a column. Find the two cards that could accept it and work to uncover one. If a useful card is buried, try moving the group immediately below it. Keep a space for a king that will uncover another card."
+      },
+      {
+        "heading": "Shortcuts",
+        "text": "{Double} to try a foundation first, then a column. Automatic foundation moves are off by default. Enable Auto-move safe cards to send safe cards home after each turn. Undo reverses that whole turn. Finish Game appears when no draws or hidden cards remain and all remaining cards can go straight home."
+      }
+    ]
+  },
+  {
+    "id": "fortythieves",
+    "title": "Forty Thieves",
+    "sections": [
+      {
+        "heading": "Two decks, eight foundations",
+        "text": "Forty cards start face up in ten columns. Send all 104 cards home, building from ace to king in suit. Each suit has two foundations. For example, the second ace of hearts starts a second heart pile. Cards sent home stay there."
+      },
+      {
+        "heading": "Move one card at a time",
+        "text": "Drag only the bottom card of a column or the top waste card. You can also {select} it and then a highlighted destination. Build down by one in the same suit. A 6♣ fits on a 7♣. Any single playable card can fill an empty column. Even a perfect sequence must move one card at a time."
+      },
+      {
+        "heading": "Try deal #2",
+        "text": "{Double} the A♦ in column 1 and the A♣ in column 6 to start two foundations. Drag the 9♠ in column 9 onto the 10♠ in column 7. That frees the 6♥. {Select} the stock once to turn up the 10♣."
+      },
+      {
+        "heading": "Make the most of one pass",
+        "text": "The stock holds 64 cards. Each draw covers the previous waste card. Playing the top card makes the one underneath available again. You can keep playing after the last draw, but there’s no recycle."
+      },
+      {
+        "heading": "Protect your spaces",
+        "text": "Try to free a short column before drawing. An empty space lets you set aside a card to reach an ace or two. When you have a choice between identical cards, play the one covering a low card or freeing a column."
+      },
+      {
+        "heading": "Shortcuts",
+        "text": "{Double} to try a foundation first, then a column. Automatic foundation moves are off by default. Enable Auto-move safe cards to send safe cards home after each turn. Undo reverses that whole turn. Finish Game appears when no draws or hidden cards remain and all remaining cards can go straight home."
+      }
+    ]
+  },
+  {
+    "id": "golf",
+    "title": "Golf",
+    "sections": [
+      {
+        "heading": "Clear seven columns",
+        "text": "One round starts with 35 face-up cards, one card on the waste and 16 draws. Clear all 35 column cards to win. The counter shows how many you’ve cleared. Unused stock is fine."
+      },
+      {
+        "heading": "Play up or down",
+        "text": "{Select} a bottom card one rank above or below the waste, or drag it onto the waste. Suits don’t matter. You can change direction at every step. Aces connect only to twos and kings only to queens. There’s no king-to-ace jump. You can’t move between columns or refill spaces."
+      },
+      {
+        "heading": "Try deal #8",
+        "text": "The waste starts with J♦. {Select} the Q♣ in column 5, then the J♥ in column 2. Go back to column 5 and {select} the 10♥ and then the 9♣. You’ve cleared four cards without drawing."
+      },
+      {
+        "heading": "Stretch your draws",
+        "text": "{Select} the stock to change the waste card. There’s only one pass, but the last draw can still start a chain. Before drawing, trace several moves. When two cards fit, check what each would uncover. Use a queen to clear a stranded king or a two to free an ace. Undo lets you try a different path."
+      }
+    ]
+  },
+  {
+    "id": "strategy",
+    "title": "Solitaire strategies",
+    "sections": [
+      {
+        "heading": "Compare two legal moves",
+        "text": "Before moving, check which card each move will expose. In Klondike and Yukon, favor revealing a hidden card. In FreeCell, look for a path to an ace before filling a free cell."
+      },
+      {
+        "heading": "Keep space in reserve",
+        "text": "An empty column can free a buried card in Forty Thieves or help you separate suits in Spider. Plan how to fill it again before dealing a Spider row."
+      },
+      {
+        "heading": "Look ahead before drawing",
+        "text": "In Golf and TriPeaks, trace several ranks in both directions. If a 6 and an 8 fit on a 7, check whether the 6 uncovers a 5 or the 8 leads to a 9. In Pyramid, save a partner for a card that would otherwise be stranded."
+      }
+    ]
+  },
+  {
+    "id": "designs",
+    "title": "Card designs",
+    "sections": [
+      {
+        "heading": "Change faces and backs",
+        "text": "Open Card Designs with the palette. Choose from 14 designs in each menu or browse with the arrows. The preview shows a stack and a face-down card. Changes apply to all games and tutorials and keep your current deal."
+      },
+      {
+        "heading": "Royal courts and empires",
+        "text": "Alongside Classic and Modern, you’ll find 12 designs inspired by royal courts, kingdoms and empires. Look for the elephant in Royal Siam, the Tudor rose in English Court and the thistle in Royal Scotland.",
+        "items": [
+          "Royal Siam",
+          "English Court",
+          "Versailles",
+          "Imperial Russia",
+          "Ancient Egypt",
+          "Imperial China",
+          "Imperial Japan",
+          "Mughal India",
+          "Ottoman Empire",
+          "Royal Scotland",
+          "Ancient Persia",
+          "Habsburg Austria"
+        ]
+      },
+      {
+        "heading": "Match or mix designs",
+        "text": "Match Back to Faces selects the matching back. You can also choose a different back independently. Restore Defaults returns both to Classic and restores Thai numerals for Royal Siam."
+      },
+      {
+        "heading": "Royal Siam numerals",
+        "text": "With Royal Siam faces, choose Thai (๒ ๓ ๔ ๕ ๖ ๗ ๘ ๙ ๑๐) or Standard (2 through 10). Both corners, exposed ranks and Golf suggestions follow the setting. A, J, Q and K stay the same."
+      }
+    ]
+  },
+  {
+    "id": "statistics",
+    "title": "Statistics and history",
+    "sections": [
+      {
+        "heading": "View another game",
+        "text": "Open Statistics and choose a game to see its results without changing the game on the table. Filter Spider by suit count or select All."
+      },
+      {
+        "heading": "The game clock",
+        "text": "On a new deal, the clock starts with your first move. It stops when you pause, leave the app, browse the library, follow a tutorial, choose a deal or confirm a change. Time is shown in minutes and seconds."
+      },
+      {
+        "heading": "When you reopen Solitaire",
+        "text": "Solitaire saves your elapsed time when you quit. Time away doesn’t count. When you reopen an unfinished game you’ve already started, the clock resumes immediately once the table is active, even if you paused before quitting. You don’t have to make another move."
+      },
+      {
+        "heading": "Reading your history",
+        "text": "Only completed games count. Win rate is wins divided by all results. The current streak counts consecutive wins or losses. Best streak, fastest time, average time and fewest moves use wins. Total time includes losses. Each manual move, run or Finish Game counts once. Automatic moves and redos add nothing. Undo doesn’t subtract moves. Each hint request and undo is logged separately."
+      },
+      {
+        "heading": "Clearing results",
+        "text": "In Statistics, choose a game and {select} Clear History for that game. Confirm to permanently erase its finished results and reset its statistics. Spider clears all suit counts, regardless of the filter. Your current deal, undo history and other games stay intact."
+      }
+    ]
+  },
+  {
+    "id": "faq",
+    "title": "Frequently asked questions",
+    "sections": [
+      {
+        "heading": "How do I quit without a loss?",
+        "text": "Quit Solitaire to save your place without recording a loss. When you reopen the app, your deal returns and the clock resumes if you’ve made a move. End Game clears the table and records a loss if you confirm after making a move."
+      },
+      {
+        "heading": "Why can’t I move a stack?",
+        "text": "Check the rules for the current game. Spider requires a single suit to move a run. FreeCell needs enough free cells and empty columns. Forty Thieves only moves one card at a time."
+      },
+      {
+        "heading": "Why can’t I deal in Spider?",
+        "text": "Fill every empty column before dealing the next row. You can split a run and rebuild it later."
+      },
+      {
+        "heading": "Where is my saved game?",
+        "text": "Solitaire automatically reopens the last game you played. To resume another game, open Game Library and choose its tile. Each game keeps its own deal and results on this device."
+      }
+    ]
+  }
+]

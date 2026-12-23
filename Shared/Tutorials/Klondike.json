@@ -1,0 +1,96 @@
+{
+  "game": "Klondike",
+  "deal": 157036,
+  "goal": "Uncover the seven columns and build four foundations in suit from ace to king.",
+  "summary": "You revealed hidden cards and played through the waste. Look for reveals before drawing again.",
+  "steps": [
+    {
+      "title": "Find an ace",
+      "action": "Move A♦ from column 7 to the diamond foundation.",
+      "why": "Start the diamond foundation. The hidden card just above the ace will turn over automatically.",
+      "source": "c7",
+      "target": "h3",
+      "count": 1
+    },
+    {
+      "title": "Build down the table",
+      "action": "Move 10♥ from column 5 to J♠ in column 1.",
+      "why": "A red ten fits on a black jack. Moving it also reveals a new card in column 5.",
+      "source": "c5",
+      "target": "c1",
+      "count": 1
+    },
+    {
+      "title": "Choose a useful six",
+      "action": "Move 5♠ from column 6 to 6♦ in column 2.",
+      "why": "Either red six works. Use the one in column 2 to uncover a card in column 6.",
+      "source": "c6",
+      "target": "c2",
+      "count": 1
+    },
+    {
+      "title": "Claim the new ace",
+      "action": "Move A♣ from column 6 to the club foundation.",
+      "why": "Send this ace home to start clubs. Watch the next face-down card turn over.",
+      "source": "c6",
+      "target": "h4",
+      "count": 1
+    },
+    {
+      "title": "Meet the stock",
+      "action": "Click the stock to turn up 9♥.",
+      "why": "The blue pile holds undealt cards. Each click turns one onto the waste beside it.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Look for an opening",
+      "action": "Click the stock to turn up A♠.",
+      "why": "The red nine has no exposed black ten to land on. A draw covers it for now.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Play from the waste",
+      "action": "Move A♠ from the waste to the spade foundation.",
+      "why": "Only the top waste card is available. Sending the ace home brings the nine back.",
+      "source": "w",
+      "target": "h1",
+      "count": 1
+    },
+    {
+      "title": "Find a bridge",
+      "action": "Click the stock to turn up 10♣.",
+      "why": "We need a black ten for that red nine. This draw supplies one.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Build on a red jack",
+      "action": "Move 10♣ from the waste to J♦ in column 6.",
+      "why": "The ten fits the jack revealed earlier. Moving it uncovers the nine in the waste again.",
+      "source": "w",
+      "target": "c6",
+      "count": 1
+    },
+    {
+      "title": "Recover the nine",
+      "action": "Move 9♥ from the waste to 10♣ in column 6.",
+      "why": "Now the nine has a home on the table. You can cycle through the waste again when the stock runs out.",
+      "source": "w",
+      "target": "c6",
+      "count": 1
+    },
+    {
+      "title": "Open another column",
+      "action": "Move 8♠ from column 5 to 9♥ in column 6.",
+      "why": "The black eight extends your run. You can move an alternating run together, but only a king can lead into an empty space.",
+      "source": "c5",
+      "target": "c6",
+      "count": 1
+    }
+  ]
+}

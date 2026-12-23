@@ -1,0 +1,120 @@
+{
+  "game": "FreeCell",
+  "deal": 1,
+  "goal": "Build four suits from ace to king. Take each move yourself or watch it first.",
+  "summary": "You uncovered an ace and moved a pair. Keep cells open so you can move longer runs.",
+  "steps": [
+    {
+      "title": "Start a foundation",
+      "action": "Move A♥ from column 5 to the heart foundation.",
+      "why": "The four spaces on the right each take one suit. Aces go first. In this lesson you decide when to send cards home.",
+      "source": "c5",
+      "target": "h2",
+      "count": 1
+    },
+    {
+      "title": "Follow the ace",
+      "action": "Move 2♥ from column 2 to the heart foundation.",
+      "why": "The two is next in hearts. Moving it also uncovers the three, so this column can help twice.",
+      "source": "c2",
+      "target": "h2",
+      "count": 1
+    },
+    {
+      "title": "Keep building",
+      "action": "Move 3♥ from column 2 to the heart foundation.",
+      "why": "Only the bottom card is free to leave. Sending this three home uncovers another ace.",
+      "source": "c2",
+      "target": "h2",
+      "count": 1
+    },
+    {
+      "title": "Start a second suit",
+      "action": "Move A♦ from column 2 to the diamond foundation.",
+      "why": "The diamond pile grows independently. Look for low cards before spending a free cell.",
+      "source": "c2",
+      "target": "h3",
+      "count": 1
+    },
+    {
+      "title": "Alternate colors",
+      "action": "Move 8♥ from column 3 to 9♠ in column 5.",
+      "why": "Build down one rank on the table. The red eight fits the black nine and uncovers a black three.",
+      "source": "c3",
+      "target": "c5",
+      "count": 1
+    },
+    {
+      "title": "Borrow a cell",
+      "action": "Move 5♣ from column 1 to free cell 1.",
+      "why": "Each space at the upper left can hold one card. Park the five so you can reach deeper into column 1.",
+      "source": "c1",
+      "target": "f1",
+      "count": 1
+    },
+    {
+      "title": "Make a plan",
+      "action": "Move 6♣ from column 1 to free cell 2.",
+      "why": "The two of clubs is behind this six. A second cell gets you closer to the red five.",
+      "source": "c1",
+      "target": "f2",
+      "count": 1
+    },
+    {
+      "title": "Leave room to maneuver",
+      "action": "Move 2♣ from column 1 to free cell 3.",
+      "why": "You have one cell left. That is enough to move two cards together when there are no empty columns.",
+      "source": "c1",
+      "target": "f3",
+      "count": 1
+    },
+    {
+      "title": "Uncover a king",
+      "action": "Move 5♥ from column 1 to 6♠ in column 7.",
+      "why": "The red five fits a black six. The king you expose can now accept a black queen.",
+      "source": "c1",
+      "target": "c7",
+      "count": 1
+    },
+    {
+      "title": "Move a pair",
+      "action": "Move Q♠ and the card below it from column 8 to K♥ in column 1.",
+      "why": "Grab the narrow strip of the queen. Its red jack travels with it because they descend in alternating colors.",
+      "source": "c8",
+      "target": "c1",
+      "count": 2
+    },
+    {
+      "title": "Extend a run",
+      "action": "Move 4♠ from column 6 to 5♥ in column 7.",
+      "why": "Put the black four under the red five. This frees a red six that can hold another black card.",
+      "source": "c6",
+      "target": "c7",
+      "count": 1
+    },
+    {
+      "title": "Use the newly exposed card",
+      "action": "Move 5♠ from column 8 to 6♦ in column 6.",
+      "why": "The five fits the six you just uncovered. Look back at column 8 for another useful move.",
+      "source": "c8",
+      "target": "c6",
+      "count": 1
+    },
+    {
+      "title": "Make a landing place",
+      "action": "Move 7♥ from column 8 to 8♠ in column 2.",
+      "why": "A red seven fits either black eight. This one in column 2 will let you recover a cell.",
+      "source": "c8",
+      "target": "c2",
+      "count": 1
+    },
+    {
+      "title": "Recover a cell",
+      "action": "Move 6♣ from free cell 2 to 7♥ in column 2.",
+      "why": "The parked six now fits on the seven. With two cells open you can move a three-card sequence.",
+      "source": "f2",
+      "target": "c2",
+      "count": 1
+    }
+  ]
+}

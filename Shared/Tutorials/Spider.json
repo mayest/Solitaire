@@ -1,0 +1,113 @@
+{
+  "game": "Spider",
+  "deal": 1,
+  "goal": "Build eight suited runs from king down to ace. Start with one suit so every descending group can travel.",
+  "summary": "You built long runs, exposed cards and dealt a row. When a suited king-to-ace run is complete it clears automatically.",
+  "steps": [
+    {
+      "title": "Start a run",
+      "action": "Move 5♠ from column 5 to 6♠ in column 2.",
+      "why": "The five fits a six. Every face-down card you uncover gives you another possible move.",
+      "source": "c5",
+      "target": "c2",
+      "count": 1
+    },
+    {
+      "title": "Carry two cards",
+      "action": "Move 6♠ and the card below it from column 2 to 7♠ in column 3.",
+      "why": "Grab the strip of the six. The five travels too because the pair descends in the same suit.",
+      "source": "c2",
+      "target": "c3",
+      "count": 2
+    },
+    {
+      "title": "Extend the sequence",
+      "action": "Move 7♠ and the 2 cards below it from column 3 to 8♠ in column 6.",
+      "why": "Start on the seven. Moving all three together reveals another hidden card.",
+      "source": "c3",
+      "target": "c6",
+      "count": 3
+    },
+    {
+      "title": "Build a second run",
+      "action": "Move 6♠ from column 2 to 7♠ in column 9.",
+      "why": "A second six has appeared. Use the seven in column 9 to make a fresh sequence.",
+      "source": "c2",
+      "target": "c9",
+      "count": 1
+    },
+    {
+      "title": "Join the five",
+      "action": "Move 5♠ from column 3 to 6♠ in column 9.",
+      "why": "This five belongs on the six. With two or four suits, a mixed run can be built but cannot move as a group.",
+      "source": "c3",
+      "target": "c9",
+      "count": 1
+    },
+    {
+      "title": "Work on high cards",
+      "action": "Move 10♠ from column 5 to J♠ in column 2.",
+      "why": "Move the ten to the jack. This uncovers a queen that can take the pair back.",
+      "source": "c5",
+      "target": "c2",
+      "count": 1
+    },
+    {
+      "title": "Bring the pair back",
+      "action": "Move J♠ and the card below it from column 2 to Q♠ in column 5.",
+      "why": "Take both cards to the queen. You gain another reveal while keeping the ten accessible.",
+      "source": "c2",
+      "target": "c5",
+      "count": 2
+    },
+    {
+      "title": "Connect longer runs",
+      "action": "Move 8♠ and the 3 cards below it from column 6 to 9♠ in column 8.",
+      "why": "The eight leads a group of four. Aim for a nine so you can add the whole group at once.",
+      "source": "c6",
+      "target": "c8",
+      "count": 4
+    },
+    {
+      "title": "Join the two halves",
+      "action": "Move 9♠ and the 4 cards below it from column 8 to 10♠ in column 5.",
+      "why": "The nine fits the ten in column 5. You now have an uninterrupted run from queen to five.",
+      "source": "c8",
+      "target": "c5",
+      "count": 5
+    },
+    {
+      "title": "Uncover the next card",
+      "action": "Move 10♠ from column 8 to J♠ in column 2.",
+      "why": "This ten has a different job. Clearing it gives the seven in column 9 somewhere to go.",
+      "source": "c8",
+      "target": "c2",
+      "count": 1
+    },
+    {
+      "title": "Reveal a low card",
+      "action": "Move 7♠ and the 2 cards below it from column 9 to 8♠ in column 8.",
+      "why": "The seven leads a suited trio. A newly exposed two can accept an ace.",
+      "source": "c9",
+      "target": "c8",
+      "count": 3
+    },
+    {
+      "title": "Use the ace",
+      "action": "Move A♠ from column 1 to 2♠ in column 9.",
+      "why": "Aces stay on the table until a full suited run is ready. They cannot hold any other card.",
+      "source": "c1",
+      "target": "c9",
+      "count": 1
+    },
+    {
+      "title": "Deal a row",
+      "action": "Click the stock to deal a row.",
+      "why": "Fill every column before dealing. A row adds ten cards, even over good runs, so use available moves first.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    }
+  ],
+  "suits": 1
+}

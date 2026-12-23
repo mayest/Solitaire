@@ -1,0 +1,88 @@
+{
+  "game": "TriPeaks",
+  "deal": 1,
+  "goal": "Clear all three peaks by playing one rank higher or lower than the waste. You can change direction every turn.",
+  "summary": "You changed direction and uncovered a peak card. Watch for king-to-ace links and use the single stock pass carefully.",
+  "steps": [
+    {
+      "title": "Read the waste",
+      "action": "Click 4♣ to play on 3♣.",
+      "why": "Start on the three. The four at the far right is one higher. Click it to make it the new waste card.",
+      "source": "c28",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Continue upward",
+      "action": "Click 5♥ to play on 4♣.",
+      "why": "The five follows the four. Suit and color do not matter. Only exposed cards are available.",
+      "source": "c25",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Change the starting rank",
+      "action": "Click the stock to turn up 10♣.",
+      "why": "A draw starts a new chain. You get one pass, so look for a playable card first.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Step down",
+      "action": "Click 9♥ to play on 10♣.",
+      "why": "The nine is one below the ten. Removing it will bring another card closer to exposure.",
+      "source": "c22",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Choose between tens",
+      "action": "Click 10♥ to play on 9♥.",
+      "why": "Go back up to the ten of hearts. Leave the diamond ten available for the return trip.",
+      "source": "c20",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Climb to the jack",
+      "action": "Click J♦ to play on 10♥.",
+      "why": "The jack follows a ten. Clearing adjacent cards can turn over more than one hidden card.",
+      "source": "c23",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Reverse again",
+      "action": "Click 10♦ to play on J♦.",
+      "why": "Play down to the other ten. A chain can zigzag for as long as the ranks connect.",
+      "source": "c21",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Try another route",
+      "action": "Click the stock to turn up J♠.",
+      "why": "Use a draw to reach the queen. An exposed card stays available until you play it.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Climb higher",
+      "action": "Click Q♦ to play on J♠.",
+      "why": "The queen is one above the jack. Two cleared supports made this card available.",
+      "source": "c12",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Reach the king",
+      "action": "Click K♣ to play on Q♦.",
+      "why": "A king can connect to either a queen or an ace here. That extra option can extend a chain.",
+      "source": "c19",
+      "target": "w",
+      "count": 1
+    }
+  ]
+}

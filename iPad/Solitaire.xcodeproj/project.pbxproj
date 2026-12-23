@@ -1,0 +1,417 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+		000000000000000000000064 = {
+			isa = "PBXFileReference";
+			path = "SolitairePad.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000065 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000064";
+		};
+		000000000000000000000066 = {
+			isa = "PBXFileReference";
+			path = "PadHelp.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000067 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000066";
+		};
+		000000000000000000000068 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Cards.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000069 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000068";
+		};
+		00000000000000000000006A = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Decks.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000006B = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000006A";
+		};
+		00000000000000000000006C = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/DropTarget.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000006D = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000006C";
+		};
+		00000000000000000000006E = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Game.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000006F = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000006E";
+		};
+		000000000000000000000070 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Library.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000071 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000070";
+		};
+		000000000000000000000072 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/PeaksTable.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000073 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000072";
+		};
+		000000000000000000000074 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Table.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000075 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000074";
+		};
+		000000000000000000000076 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/TutorialView.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000077 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000076";
+		};
+		000000000000000000000078 = {
+			isa = "PBXFileReference";
+			path = "../macOS/Sources/Solitaire/Windows.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000079 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000078";
+		};
+		00000000000000000000007A = {
+			isa = "PBXFileReference";
+			path = "Assets.xcassets";
+			lastKnownFileType = "folder.assetcatalog";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000007B = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000007A";
+		};
+		00000000000000000000007C = {
+			isa = "PBXFileReference";
+			path = "../Shared/Decks";
+			lastKnownFileType = "folder";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000007D = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000007C";
+		};
+		00000000000000000000007E = {
+			isa = "PBXFileReference";
+			path = "../Shared/Tutorials";
+			lastKnownFileType = "folder";
+			sourceTree = "SOURCE_ROOT";
+		};
+		00000000000000000000007F = {
+			isa = "PBXBuildFile";
+			fileRef = "00000000000000000000007E";
+		};
+		000000000000000000000080 = {
+			isa = "PBXFileReference";
+			path = "../Shared/Help/topics.json";
+			lastKnownFileType = "text.json";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000081 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000080";
+		};
+		000000000000000000000082 = {
+			isa = "PBXFileReference";
+			path = "../LICENSE";
+			lastKnownFileType = "text";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000083 = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000082";
+		};
+		000000000000000000000003 = {
+			isa = "PBXFileReference";
+			path = "Solitaire.app";
+			explicitFileType = "wrapper.application";
+			sourceTree = "BUILT_PRODUCTS";
+		};
+		000000000000000000000004 = {
+			isa = "PBXGroup";
+			name = "Products";
+			children = ("000000000000000000000003", "000000000000000000000029");
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 = {
+			isa = "PBXGroup";
+			children = ("000000000000000000000064", "000000000000000000000066", "000000000000000000000068", "00000000000000000000006A", "00000000000000000000006C", "00000000000000000000006E", "000000000000000000000070", "000000000000000000000072", "000000000000000000000074", "000000000000000000000076", "000000000000000000000078", "00000000000000000000007A", "00000000000000000000007C", "00000000000000000000007E", "000000000000000000000080", "000000000000000000000082", "000000000000000000000004", "000000000000000000000028");
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = "../macOS";
+		};
+		000000000000000000000007 = {
+			isa = "XCSwiftPackageProductDependency";
+			productName = "Rules";
+			package = "000000000000000000000006";
+		};
+		000000000000000000000008 = {
+			isa = "PBXBuildFile";
+			productRef = "000000000000000000000007";
+		};
+		00000000000000000000000A = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ("000000000000000000000065", "000000000000000000000067", "000000000000000000000069", "00000000000000000000006B", "00000000000000000000006D", "00000000000000000000006F", "000000000000000000000071", "000000000000000000000073", "000000000000000000000075", "000000000000000000000077", "000000000000000000000079");
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000B = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ("000000000000000000000008");
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000C = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ("00000000000000000000007B", "00000000000000000000007D", "00000000000000000000007F", "000000000000000000000081", "000000000000000000000083");
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000015 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = "YES";
+				ENABLE_TESTABILITY = "YES";
+			};
+		};
+		000000000000000000000016 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+		};
+		000000000000000000000014 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("000000000000000000000015", "000000000000000000000016");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		00000000000000000000001F = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tim.solitaire.ipad";
+				PRODUCT_NAME = "Solitaire";
+				TARGETED_DEVICE_FAMILY = "2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_FILE = "Info.plist";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = "Dark";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "3";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) BUNDLED_LESSONS";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = "YES";
+				ENABLE_TESTABILITY = "YES";
+			};
+		};
+		000000000000000000000020 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tim.solitaire.ipad";
+				PRODUCT_NAME = "Solitaire";
+				TARGETED_DEVICE_FAMILY = "2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_FILE = "Info.plist";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = "Dark";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "3";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) BUNDLED_LESSONS";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+		};
+		00000000000000000000001E = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("00000000000000000000001F", "000000000000000000000020");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000002 = {
+			isa = "PBXNativeTarget";
+			name = "Solitaire";
+			productName = "Solitaire";
+			productReference = "000000000000000000000003";
+			productType = "com.apple.product-type.application";
+			buildConfigurationList = "00000000000000000000001E";
+			buildPhases = ("00000000000000000000000A", "00000000000000000000000B", "00000000000000000000000C");
+			dependencies = ();
+			buildRules = ();
+			packageProductDependencies = ("000000000000000000000007");
+		};
+		000000000000000000000028 = {
+			isa = "PBXFileReference";
+			path = "SolitaireUITests.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		000000000000000000000029 = {
+			isa = "PBXFileReference";
+			path = "SolitaireUITests.xctest";
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = "BUILT_PRODUCTS";
+		};
+		00000000000000000000002A = {
+			isa = "PBXBuildFile";
+			fileRef = "000000000000000000000028";
+		};
+		00000000000000000000002B = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ("00000000000000000000002A");
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000033 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tim.solitaire.ipad.uitests";
+				TARGETED_DEVICE_FAMILY = "2";
+				PRODUCT_NAME = "SolitaireUITests";
+				TEST_TARGET_NAME = "Solitaire";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = "YES";
+				ENABLE_TESTABILITY = "YES";
+			};
+		};
+		000000000000000000000034 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tim.solitaire.ipad.uitests";
+				TARGETED_DEVICE_FAMILY = "2";
+				PRODUCT_NAME = "SolitaireUITests";
+				TEST_TARGET_NAME = "Solitaire";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+		};
+		000000000000000000000032 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("000000000000000000000033", "000000000000000000000034");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		00000000000000000000002C = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "000000000000000000000001";
+			proxyType = 1;
+			remoteGlobalIDString = "000000000000000000000002";
+			remoteInfo = "Solitaire";
+		};
+		00000000000000000000002D = {
+			isa = "PBXTargetDependency";
+			target = "000000000000000000000002";
+			targetProxy = "00000000000000000000002C";
+		};
+		00000000000000000000002E = {
+			isa = "PBXNativeTarget";
+			name = "SolitaireUITests";
+			productName = "SolitaireUITests";
+			productReference = "000000000000000000000029";
+			productType = "com.apple.product-type.bundle.ui-testing";
+			buildConfigurationList = "000000000000000000000032";
+			buildPhases = ("00000000000000000000002B");
+			dependencies = ("00000000000000000000002D");
+			buildRules = ();
+		};
+		000000000000000000000001 = {
+			isa = "PBXProject";
+			buildConfigurationList = "000000000000000000000014";
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = "en";
+			knownRegions = ("en", "Base");
+			mainGroup = "000000000000000000000005";
+			productRefGroup = "000000000000000000000004";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ("000000000000000000000002", "00000000000000000000002E");
+			packageReferences = ("000000000000000000000006");
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				TargetAttributes = {
+					00000000000000000000002E = {
+						TestTargetID = "000000000000000000000002";
+					};
+				};
+			};
+		};
+	};
+	rootObject = "000000000000000000000001";
+}

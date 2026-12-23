@@ -1,0 +1,88 @@
+{
+  "game": "Pyramid",
+  "deal": 1,
+  "goal": "Clear the 28 pyramid cards. Pair two uncovered cards totaling 13 or remove a king by itself.",
+  "summary": "You opened the middle and used a waste card. Check which pair uncovers the most cards before drawing.",
+  "steps": [
+    {
+      "title": "Start at the corners",
+      "action": "Pair 9♥ with 4♣.",
+      "why": "Nine plus four makes thirteen. Click either card and then the other, or drag them together. Suits do not matter.",
+      "source": "c22",
+      "target": "c28",
+      "count": 1
+    },
+    {
+      "title": "Open the middle",
+      "action": "Pair 5♥ with 8♠.",
+      "why": "Five and eight are neighbors. Removing both uncovers the card resting above them.",
+      "source": "c25",
+      "target": "c26",
+      "count": 1
+    },
+    {
+      "title": "A king stands alone",
+      "action": "Click K♣ to remove it.",
+      "why": "Kings are worth thirteen. One click removes this newly uncovered king without using another card.",
+      "source": "c19",
+      "target": "c19",
+      "count": 1
+    },
+    {
+      "title": "Uncover both sides",
+      "action": "Click K♠ to remove it.",
+      "why": "This second king is free too. Its removal opens a ten because both cards beneath the ten are gone.",
+      "source": "c27",
+      "target": "c27",
+      "count": 1
+    },
+    {
+      "title": "Use the waste",
+      "action": "Click the stock to turn up 3♣.",
+      "why": "The blue pile is the stock. A draw turns one card onto the waste, where the top card can join a pair.",
+      "source": "s",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Pair across piles",
+      "action": "Pair 10♥ with 3♣.",
+      "why": "The ten and the three make thirteen. The waste helps, but only removed pyramid cards count toward 28.",
+      "source": "c20",
+      "target": "w",
+      "count": 1
+    },
+    {
+      "title": "Look across rows",
+      "action": "Pair 6♥ with 7♥.",
+      "why": "Both cards are uncovered. You can match the six with the seven even though they are in different rows.",
+      "source": "c14",
+      "target": "c24",
+      "count": 1
+    },
+    {
+      "title": "Count the jack",
+      "action": "Pair 2♦ with J♦.",
+      "why": "A jack is eleven, so it needs a two. A queen would need an ace, which is worth one.",
+      "source": "c18",
+      "target": "c23",
+      "count": 1
+    },
+    {
+      "title": "Work up the edge",
+      "action": "Pair 3♦ with 10♦.",
+      "why": "Match the free three and ten. Clearing the lower rows opens more choices near the top.",
+      "source": "c13",
+      "target": "c21",
+      "count": 1
+    },
+    {
+      "title": "Take the free king",
+      "action": "Click K♥ to remove it.",
+      "why": "No partner is needed. When you run out of matches, use the stock. You can make three passes in all.",
+      "source": "c17",
+      "target": "c17",
+      "count": 1
+    }
+  ]
+}
