@@ -1,12 +1,23 @@
 # Solitaire
 
-Solitaire includes eight games for Mac, Windows and iPad. The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app uses C# and WPF.
+Solitaire includes eight games for Mac, Windows and iPad.
+
+## Download Solitaire 1.0.0
+
+- **[Download for Mac (.dmg)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-macOS-Universal.dmg)** — macOS 14 or later, Apple silicon or Intel
+- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
+
+See the [installation instructions, signing notices and checksums](https://github.com/mayest/Solitaire/releases/tag/v1.0.0). The [iPad version](iPad/README.md) currently requires Xcode.
+
+## Playing Solitaire
 
 Choose a numbered deal, ask for a hint or follow a guided lesson. Each game saves its own board, undo history, clock and results locally. You can switch among 14 face and back designs during play. Rules, strategies and tutorials work offline.
 
 ![Game Library on Mac showing all eight layouts](Windows/Reference/Library.png)
 
 ## Source layout
+
+The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app uses C# and WPF.
 
 | Folder | Contents |
 | --- | --- |
