@@ -7,9 +7,10 @@ Tim’s Royal Solitaire is 100% free and open source. Play eight games on Mac, W
 ## Download Tim’s Royal Solitaire 1.0.0
 
 - **[Download for Mac (.dmg)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-macOS-Universal.dmg)** — macOS 14 or later, Apple silicon or Intel
-- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build20/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
+- **[Get it free from the Microsoft Store](https://apps.microsoft.com/detail/9PGCWJF2PRRX)** — Windows 10 or 11, x64
+- **[Download the Windows installer from GitHub (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build20/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — unsigned, so Windows may show an unknown-publisher warning
 
-See installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build20). The [iPad version](iPad/README.md) currently requires Xcode.
+For direct GitHub downloads, see installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build20). The [iPad version](iPad/README.md) currently requires Xcode.
 
 ## Bug Reports and Contributions
 
@@ -48,7 +49,6 @@ In builds from this branch, open the **About** window on Mac or Windows for the 
 
 - Before submission, check support contact details and retention practices and verify the privacy answers against the shipping builds.
 - When the Mac App Store listing is live, update the Mac download links in this README and [the Mac guide](docs/mac.html) to the verified listing.
-- When the Microsoft Store listing is live, update the Windows download links in this README and [the Windows guide](docs/windows.html) to the verified listing.
 - For each launch, update the homepage and support instructions. Keep signing warnings specific to direct downloads and verify the published links while signed out.
 
 ## Build and test
