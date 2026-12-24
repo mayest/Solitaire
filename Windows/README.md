@@ -69,7 +69,7 @@ Saves live below `%LOCALAPPDATA%/Solitaire/<kind>/session.json`. They include sc
 
 ## Windows adaptations and validation limits
 
-The app uses native Windows captions, dialogs, menus, ComboBoxes and DataGrid controls. The library is an owned dialog rather than a SwiftUI sheet. Georgia / Segoe UI replace Apple fonts; card pips, court symbols, backs and the heart/spade icon are drawn locally. The header scales down at narrow widths; table geometry remains independent of the header. Font metrics, shadows, native control styling and the icon are approximations rather than pixel-identical Mac artwork.
+The app uses native Windows captions, dialogs, menus, ComboBoxes and DataGrid controls. The library is an owned dialog rather than a SwiftUI sheet. Georgia / Segoe UI replace Apple fonts; card pips, court symbols and backs are drawn locally. The header scales down at narrow widths; table geometry remains independent of the header. Font metrics, shadows and native control styling are approximations rather than pixel-identical Mac artwork.
 
 Reveal animations use a positive horizontal cosine scale and switch surfaces edge-on; the cascade ports the Mac time/bounce equations and respects Windows client-area animation settings. FreeCell launches cards from the actual foundation centers. The moving pile covers destination outlines where they overlap.
 
@@ -105,3 +105,9 @@ To reproduce the package, install Inno Setup 6.7.4 (or provide its portable comp
 ```
 
 This runs the Release build and tests, publishes the self-contained runtime and compiles `installer/Solitaire.iss`. Generated setup and checksum files go to ignored `publish/installer/`. Debug symbols, game data and developer tools are not included. The installer source and build script are committed so future releases can use the same packaging process.
+
+## Application icons
+
+Open **Card Designs** (Ctrl+Shift+Comma) and choose **App Icon**. Pick a court, Original Solitaire, or Match current card design. Matching tracks Faces, with Original Solitaire for Classic and Modern. The choice persists locally. The executable, installer and Store artwork use Royal Siam. Windows may keep this icon on Start and pinned shortcuts. The app never edits shortcuts.
+
+Run `powershell.exe -NoProfile -File scripts/Build-Icons.ps1` from Windows to regenerate the multi-resolution Solitaire.ico and the Store package logos under publish/StoreAssets from the approved 256-pixel PNG. Larger Store sizes are upscaled from this reference. The Store images are packaging inputs and are excluded from the standalone installer. See [Card Designs](CARD-DESIGNS.md#app-icon) for behavior and checks.

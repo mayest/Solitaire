@@ -59,7 +59,7 @@ internal sealed record Deck(string Key, string Title)
     }
 }
 
-internal sealed record Design(Deck Faces, Deck Backs, bool Thai = true)
+internal sealed record Design(Deck Faces, Deck Backs, bool Thai = true, string AppIcon = "siam")
 {
     internal static readonly Design Default = new(Deck.Classic, Deck.Classic);
     static readonly string[] thaiRanks = ["A","๒","๓","๔","๕","๖","๗","๘","๙","๑๐","J","Q","K"];
@@ -89,7 +89,10 @@ internal sealed class CardDesigns
                 if (!root.TryGetProperty(name, out var value) || value.ValueKind != JsonValueKind.String) return Deck.Classic;
                 return Deck.BuiltIn.FirstOrDefault(d => d.Key == value.GetString()) ?? Deck.Classic;
             }
-            Current = new(Read("cardFace"), Read("cardBack"), !root.TryGetProperty("thaiDigits", out var t) || t.ValueKind != JsonValueKind.False);
+            string? key = root.TryGetProperty("appIcon", out var icon) && icon.ValueKind == JsonValueKind.String
+                ? icon.GetString() : null;
+            string choice = IconChoice.All.FirstOrDefault(c => c.Key == key)?.Key ?? Design.Default.AppIcon;
+            Current = new(Read("cardFace"), Read("cardBack"), !root.TryGetProperty("thaiDigits", out var t) || t.ValueKind != JsonValueKind.False, choice);
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException or JsonException) { }
     }
@@ -107,7 +110,7 @@ internal sealed class CardDesigns
     }
 
     void Persist(Design d) => Atomic(preferences, stream => JsonSerializer.Serialize(stream,
-        new { cardFace = d.Faces.Key, cardBack = d.Backs.Key, thaiDigits = d.Thai }));
+        new { cardFace = d.Faces.Key, cardBack = d.Backs.Key, thaiDigits = d.Thai, appIcon = d.AppIcon }));
 
     internal void Select(Design design)
     {

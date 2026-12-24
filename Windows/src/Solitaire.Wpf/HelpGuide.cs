@@ -61,7 +61,7 @@ internal static class HelpGuide
             }
             if (topic.Id == "library")
                 ParagraphText("Click the Options arrow beside New Deal for Choose Deal (Ctrl+D), Restart Deal (Ctrl+R) and Spider difficulty settings.");
-            if (topic.Id == "designs") ParagraphText("Press Ctrl+Shift+Comma or click the palette beside Statistics.");
+            if (topic.Id == "designs") ParagraphText("Press Ctrl+Shift+Comma or click Card Designs beside Statistics. Under App Icon, choose Royal Siam (default), another court, Original Solitaire or Match current card design. Matching follows Faces and uses the original icon for Classic and Modern. Your choice is saved automatically. The Start menu and pinned taskbar icons may keep Royal Siam.");
             if (topic.Id == "statistics") ParagraphText("Press Ctrl+I to open Statistics. The clock keeps running while Help, Statistics or Card Designs is active, unless the table is paused or minimized.");
             if (topic.Id == "start") ParagraphText("Solitaire saves locally after moves and when you close the main window (Alt+F4). Open Game Library (Ctrl+L) to resume another game.");
             foreach (var section in topic.Sections)

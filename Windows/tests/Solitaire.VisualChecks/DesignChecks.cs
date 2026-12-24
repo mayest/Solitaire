@@ -89,6 +89,7 @@ sealed partial class VisualChecks
         Check(store.Current.Thai && store.Current.Faces == Deck.Siam, "Siam default");
         Check(store.Current.Rank(new Card(9)) == "๑๐" && store.Current.Rank(new Card(1)) == "๒", "Thai indices");
         Capture((FrameworkElement)picker.Content,"Picker");
+        CheckIcons(w, picker, folder);
         store.Select(store.Current with { Thai = false });
         Check(store.Current.GolfPrompt(nine.Rank) == "Play 8 or 10","Standard Golf");
         Check(new CardDesigns(folder).Current == store.Current,"standard ranks retained");
@@ -130,12 +131,61 @@ sealed partial class VisualChecks
         w.ExitTutorial();
         CheckRetiredPreference(profile);
         var menus = Descendants(picker).OfType<ComboBox>().ToArray();
-        Check(menus.Length == 2 && menus.All(menu => menu.Items.Cast<Deck>().SequenceEqual(Deck.BuiltIn)), "14 built-in options");
+        Check(menus.Length == 3 && menus.Take(2).All(menu => menu.Items.Cast<Deck>().SequenceEqual(Deck.BuiltIn)), "14 built-in options");
         Check(!Descendants(picker).OfType<Button>().Any(b => b.Content?.ToString()?.Contains("Image") == true), "image controls");
         Check(w.Session.Board.Kind == Kind.Klondike, "design changed active game");
         picker.Close();
         w.Close();
         Console.WriteLine("Design checks passed.");
+    }
+
+    void CheckIcons(MainWindow window, DesignWindow picker, string folder)
+    {
+        var store = window.Designs;
+        var original = store.Current;
+        var menu = Descendants(picker).OfType<ComboBox>().Single(c => c.ItemsSource == IconChoice.All);
+        Check(menu.Items.Count == 14 && menu.SelectedIndex == 0 && original.AppIcon == "siam", "default icon");
+        var sheet = new WrapPanel { Width = 600, Background = Brushes.White };
+        window.Auxiliary(true);
+        var help = Windows.OfType<Window>().Single(w => w.Title == "Solitaire Help");
+        var icons = new HashSet<ImageSource>();
+        foreach (var choice in IconChoice.All.Where(i => i.Key != "match"))
+        {
+            menu.SelectedItem = choice;
+            Check(store.Current == (original with { AppIcon = choice.Key }), "icon overwrote card choices");
+            var fixedIcon = window.Icon;
+            Check(icons.Add(fixedIcon) && picker.Icon == fixedIcon && help.Icon == fixedIcon, "live window icons");
+            store.Select(store.Current with { Faces = Deck.Modern });
+            Check(window.Icon == fixedIcon && new CardDesigns(folder).Current == store.Current, "fixed icon persistence");
+            store.Select(store.Current with { Faces = original.Faces });
+            foreach (int size in new[] { 64,80,96,128 })
+            {
+                var bitmap = AppIcons.Get(choice.Key, size);
+                Check(bitmap.IsFrozen && bitmap == AppIcons.Get(choice.Key, size), "DPI icon cache");
+            }
+            sheet.Children.Add(new Image { Width = 150, Height = 150, Source = AppIcons.Get(choice.Key, 256) });
+        }
+        help.Close();
+        sheet.Measure(new(600,600));
+        sheet.Arrange(new(0,0,600,600));
+        sheet.UpdateLayout();
+        Capture(sheet, "AppIcons");
+        menu.SelectedValue = "match";
+        foreach (var deck in Deck.BuiltIn)
+        {
+            store.Select(store.Current with { Faces = deck });
+            var icon = window.Icon;
+            int size = (int)Math.Round(64 * VisualTreeHelper.GetDpi(window).DpiScaleX);
+            Check(icon == AppIcons.Get(deck.Illustrated ? deck.Key : "original", size), "match " + deck.Key);
+            store.Select(store.Current with { Backs = deck, Thai = !store.Current.Thai });
+            Check(window.Icon == icon && new CardDesigns(folder).Current == store.Current, "independent back and numeral");
+        }
+        var restart = new MainWindow(Path.GetDirectoryName(folder)!);
+        Check(IconChoice.Resolve(restart.Designs.Current) == "austria" &&
+            restart.Icon == AppIcons.Get("austria", (int)Math.Round(64 * VisualTreeHelper.GetDpi(restart).DpiScaleX)), "matching after relaunch");
+        restart.Close();
+        store.Select(original);
+        Console.WriteLine("Fixed and matching icons, window updates, scaling, cache and restart passed.");
     }
 
     static void CheckRetiredPreference(string profile)
@@ -162,6 +212,9 @@ sealed partial class VisualChecks
             }
             Check(present ? original.SequenceEqual(File.ReadAllBytes(image)) : !File.Exists(image), "legacy file changed");
         }
+        File.WriteAllText(settings, """{"cardFace":"japan","cardBack":"modern","thaiDigits":false,"appIcon":"invalid"}""");
+        Check(new CardDesigns(folder).Current == new Design(Deck.BuiltIn.Single(d => d.Key == "japan"), Deck.Modern, false),
+            "unknown icon fallback");
         Console.WriteLine("Retired and unknown backs, face and numeral retention, and untouched legacy file passed.");
     }
 }

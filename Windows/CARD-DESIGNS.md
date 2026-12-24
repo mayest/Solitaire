@@ -2,15 +2,14 @@
 
 See [Decks.swift](../macOS/Sources/Solitaire/Decks.swift) for preferences and preview, [Cards.swift](../macOS/Sources/Solitaire/Cards.swift) for drawing, and [Table.swift](../macOS/Sources/Solitaire/Table.swift) for Golf.
 
-## Next update — App icon
+<a id="next-update--app-icon"></a>
+## App icon
 
-Planned for Windows before Microsoft Store submission. The [256 px Royal Siam A reference](Reference/Royal-Siam-KQ.png) shows the approved design. Keep the teal tile, gold borders, King of Spades behind the Queen of Hearts, and inward-facing portraits. Use Royal Siam for the packaged default icon, including the executable, installer and Store assets. Keep the original two-suit artwork available.
+Open Card Designs with Ctrl+Shift+Comma. Tab to **App Icon** and use the arrow keys to browse the 12 courts, Original Solitaire or **Match current card design**. The preview shows the effective icon. Matching follows Faces, using Original Solitaire for Classic and Modern. Backs and numerals are independent. Restore Defaults resets the icon to Royal Siam as well as resetting the cards.
 
-Add a keyboard-accessible **App icon** selector to Card Designs. Offer Royal Siam (default), the other 11 courts, Original and **Match current card design**. Store the choice independently in local preferences. Preserve existing face, back and numeral settings on upgrade. Missing or unknown icon preferences fall back to Royal Siam.
+The local `appIcon` preference uses a court key, `original` or `match`. Missing and unknown values use Royal Siam. The [approved tile](Reference/Royal-Siam-KQ.png) supplies the packaged icon. Other courts reuse the shared JPEG king and queen panels, with the king mirrored. The running app caches icons by court and pixel size. Changes apply to open windows. Windows may retain the packaged Royal Siam icon for Start and pinned shortcuts.
 
-In matching mode, follow `Design.Faces` on startup and on `Designs.Changed`. Classic and Modern use Original. Changing only Backs or Thai numerals must leave the icon alone. A fixed choice stays fixed. Reuse `Deck.Panel(0)` and `Deck.Panel(1)` from the existing JPEGs. Mirror the king and render onto a transparent WPF bitmap at the required size. Cache the result by court and size. Avoid shipping full-size copies of every illustration.
-
-Update the main and owned window icons. Keep packaged assets fixed and avoid modifying pinned shortcuts or the installation directory. Explain in Help that the Start menu and pinned icons may retain Royal Siam. Check the installed Store package, taskbar, Alt+Tab and window captions at 100–200% scaling. Test all 14 face selections, independent backs, fixed choices, restart and invalid preferences. Verify that switching icons preserves the active game, timer, undo history and statistics.
+Run the design checks described in [Windows setup](README.md) to exercise live changes, independent preferences, restart and game preservation. When a Store package is available, verify the installed tile, taskbar, Alt+Tab and captions on 100–200% displays.
 
 ## Interaction checks
 
