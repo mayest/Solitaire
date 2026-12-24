@@ -25,6 +25,12 @@ sealed partial class VisualChecks : Application
             ShutdownMode = ShutdownMode.OnExplicitShutdown;
             output = e.Args.FirstOrDefault(a => !a.StartsWith("--"));
             if (output != null) Directory.CreateDirectory(output);
+            if (e.Args.Contains("--export-icons"))
+            {
+                ExportIcons(output ?? throw new ArgumentException("Specify the Icons output folder."));
+                Shutdown(0);
+                return;
+            }
             var profile = Directory.CreateTempSubdirectory("SolitaireReview-");
             if (e.Args.Contains("--help-checks") || e.Args.Contains("--keyboard"))
             {

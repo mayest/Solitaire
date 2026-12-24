@@ -5,11 +5,9 @@ See [Decks.swift](../macOS/Sources/Solitaire/Decks.swift) for preferences and pr
 <a id="next-update--app-icon"></a>
 ## App icon
 
-Open Card Designs with Ctrl+Shift+Comma. Tab to **App Icon** and use the arrow keys to browse the 12 courts, Original Solitaire or **Match current card design**. The preview shows the effective icon. Matching follows Faces, using Original Solitaire for Classic and Modern. Backs and numerals are independent. Restore Defaults resets the icon to Royal Siam as well as resetting the cards.
+Windows uses [Royal Siam A](Reference/Royal-Siam-KQ.png) for the executable, installer and running windows. Card Designs controls only faces, backs and Royal Siam numerals. Older appIcon values are ignored. Windows handles shortcut icons separately, so changing a window icon cannot reliably update existing Start or taskbar pins.
 
-The local `appIcon` preference uses a court key, `original` or `match`. Missing and unknown values use Royal Siam. The [approved tile](Reference/Royal-Siam-KQ.png) supplies the packaged icon. Other courts reuse the shared JPEG king and queen panels, with the king mirrored. The running app caches icons by court and pixel size. Changes apply to open windows. Windows may retain the packaged Royal Siam icon for Start and pinned shortcuts.
-
-Run the design checks described in [Windows setup](README.md) to exercise live changes, independent preferences, restart and game preservation. When a Store package is available, verify the installed tile, taskbar, Alt+Tab and captions on 100–200% displays.
+The [installer](README.md#application-icons) includes 13 shortcut icons and [instructions](installer/Shortcut%20icons.txt). Run the design checks to verify that all 196 face/back pairs leave the app icon unchanged.
 
 ## Interaction checks
 

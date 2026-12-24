@@ -28,6 +28,12 @@ foreach ($lesson in $lessons) {
         throw "Published tutorial differs from source: $($lesson.Name)"
     }
 }
+$icons = (New-Item -ItemType Directory -Force -Path (Join-Path $publish 'Icons')).FullName
+Copy-Item -LiteralPath (Join-Path $windows 'src\Solitaire.Wpf\Solitaire.ico') -Destination (Join-Path $icons 'Royal Siam.ico')
+Copy-Item -LiteralPath (Join-Path $windows 'src\Solitaire.Wpf\Original.ico') -Destination (Join-Path $icons 'Original Solitaire.ico')
+Copy-Item -LiteralPath (Join-Path $windows 'installer\Shortcut icons.txt') -Destination $icons
+& dotnet run --project (Join-Path $windows 'tests\Solitaire.VisualChecks') -c Release --no-build -- --export-icons $icons
+if ($LASTEXITCODE -ne 0) { throw 'Shortcut icon export failed' }
 & $compiler /Q "/DAppVersion=$Version" "/DPublishDirectory=$publish" "/DInstallerOutput=$output" (Join-Path $windows 'installer\Solitaire.iss')
 if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed' }
 $installer = Join-Path $output "Solitaire-$Version-Windows-x64-Setup.exe"

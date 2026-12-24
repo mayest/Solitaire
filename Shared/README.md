@@ -5,7 +5,7 @@ Keep platform-independent game conventions and test examples here. Each app impl
 ## Next update
 
 - [ ] Use [Royal Siam A](../Windows/Reference/Royal-Siam-KQ.png) as the default app icon on Mac, iPad and Windows. Keep the original icon available.
-- [ ] Add **Match current card design** to Card Designs. Follow the Faces selection across all 12 courts. Use the original icon for Classic and Modern. Keep Royal Siam as the default until the player opts in. See the [Windows handoff](../Windows/CARD-DESIGNS.md#next-update--app-icon) for the proposed behavior.
+- [ ] Add **Match current card design** to Card Designs on Mac and iPad. Follow the Faces selection across all 12 courts. Use the original icon for Classic and Modern. Keep Royal Siam as the default until the player opts in. Windows uses a [fixed icon and optional shortcut icons](../Windows/CARD-DESIGNS.md#app-icon).
 - [ ] Test the running Dock icon on Mac and bundled alternate Home Screen icons on iPad. Verify the iPad system confirmation flow and distribution validation before shipping. Avoid repeated prompts while browsing previews.
 
 ## FreeCell numbered deals

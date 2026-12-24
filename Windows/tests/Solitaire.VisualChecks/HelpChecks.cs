@@ -40,6 +40,7 @@ sealed partial class VisualChecks
             string title = (string)selector.SelectedItem;
             if (title == "Card designs")
             {
+                Check(text.Contains("Change Icon") && !text.Contains("Match current card design"), "shortcut instructions");
                 Check(Deck.BuiltIn.All(d => text.Contains(d.Title)), "missing deck");
                 Capture((FrameworkElement)VisualTreeHelper.GetChild(help, 0), "DesignGuide");
             }

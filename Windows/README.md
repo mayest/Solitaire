@@ -108,6 +108,8 @@ This runs the Release build and tests, publishes the self-contained runtime and 
 
 ## Application icons
 
-Open **Card Designs** (Ctrl+Shift+Comma) and choose **App Icon**. Pick a court, Original Solitaire, or Match current card design. Matching tracks Faces, with Original Solitaire for Classic and Modern. The choice persists locally. The executable, installer and Store artwork use Royal Siam. Windows may keep this icon on Start and pinned shortcuts. The app never edits shortcuts.
+Royal Siam is the permanent application icon. The installer includes all 12 court designs and Original Solitaire in the Icons folder beside Solitaire.exe. To change a desktop shortcut, right-click it, select **Properties → Shortcut → Change Icon → Browse**, then choose a file from `C:\Program Files\Solitaire\Icons` and click **Open → OK → Apply**. See the [full instructions](installer/Shortcut%20icons.txt). Windows may retain Royal Siam for Start or taskbar pins.
+
+Build-Installer.ps1 copies the Royal Siam and original ICO files, renders the other 11 courts from shared JPEGs using the visual checks project, and verifies the icon collection before compiling the installer. The app never edits shortcuts.
 
 Run `powershell.exe -NoProfile -File scripts/Build-Icons.ps1` from Windows to regenerate the multi-resolution Solitaire.ico and the Store package logos under publish/StoreAssets from the approved 256-pixel PNG. Larger Store sizes are upscaled from this reference. The Store images are packaging inputs and are excluded from the standalone installer. See [Card Designs](CARD-DESIGNS.md#app-icon) for behavior and checks.

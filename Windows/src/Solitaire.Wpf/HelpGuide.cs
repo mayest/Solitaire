@@ -61,7 +61,13 @@ internal static class HelpGuide
             }
             if (topic.Id == "library")
                 ParagraphText("Click the Options arrow beside New Deal for Choose Deal (Ctrl+D), Restart Deal (Ctrl+R) and Spider difficulty settings.");
-            if (topic.Id == "designs") ParagraphText("Press Ctrl+Shift+Comma or click Card Designs beside Statistics. Under App Icon, choose Royal Siam (default), another court, Original Solitaire or Match current card design. Matching follows Faces and uses the original icon for Classic and Modern. Your choice is saved automatically. The Start menu and pinned taskbar icons may keep Royal Siam.");
+            if (topic.Id == "designs")
+            {
+                ParagraphText("Press Ctrl+Shift+Comma or click Card Designs beside Statistics.");
+                var icons = System.IO.Path.Combine(AppContext.BaseDirectory, "Icons");
+                ParagraphText("Solitaire always uses Royal Siam for its windows. The Windows installer includes 13 optional shortcut icons.");
+                ParagraphText($"To customize a desktop shortcut, right-click it and choose Properties → Shortcut → Change Icon → Browse. Choose an .ico file in {icons}, then select Open, OK and Apply. Start and taskbar pins may keep Royal Siam even after repinning.");
+            }
             if (topic.Id == "statistics") ParagraphText("Press Ctrl+I to open Statistics. The clock keeps running while Help, Statistics or Card Designs is active, unless the table is paused or minimized.");
             if (topic.Id == "start") ParagraphText("Solitaire saves locally after moves and when you close the main window (Alt+F4). Open Game Library (Ctrl+L) to resume another game.");
             foreach (var section in topic.Sections)

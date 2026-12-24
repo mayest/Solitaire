@@ -46,15 +46,7 @@ public sealed class MainWindow : Window
             }
         if (File.Exists(preference) && Enum.TryParse<Kind>(File.ReadAllText(preference), out var saved))
             kind = saved;
-        void RefreshIcon()
-        {
-            int size = (int)Math.Round(64 * VisualTreeHelper.GetDpi(this).DpiScaleX);
-            Icon = AppIcons.Get(IconChoice.Resolve(Designs.Current), size);
-        }
-        RefreshIcon();
-        SourceInitialized += (_, _) => RefreshIcon();
-        DpiChanged += (_, _) => RefreshIcon();
-        Designs.Changed += RefreshIcon;
+        Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/Solitaire;component/Solitaire.ico"));
         visited.Add(kind);
         Title = visualReview ? "Solitaire · Synthetic review" : "Solitaire";
         Width = 1106;
@@ -333,7 +325,7 @@ public sealed class MainWindow : Window
     }
     Window Dialog(string title, int width, double height = double.NaN)
     {
-        var w = new Window { Title = title, Owner = this, Icon = Icon, Width = width, Height = height, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = TableSurface.Brush("#092226"), Foreground = Foreground };
+        var w = new Window { Title = title, Owner = this, Width = width, Height = height, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = TableSurface.Brush("#092226"), Foreground = Foreground };
         if (double.IsNaN(height))
             w.SizeToContent = SizeToContent.Height;
         var p = new StackPanel { Margin = new(24) };
@@ -441,8 +433,7 @@ public sealed class MainWindow : Window
     {
         if (designWindow == null)
         {
-            designWindow = new DesignWindow(Designs) { Owner = this };
-            BindIcon(designWindow);
+            designWindow = new DesignWindow(Designs) { Owner = this, Icon = Icon };
             designWindow.Closed += (_, _) => designWindow = null;
             designWindow.Show();
         }
@@ -542,9 +533,6 @@ public sealed class MainWindow : Window
         finally { modal = false; playClock.Reset(); }
     }
 
-    void BindIcon(Window window) => window.SetBinding(IconProperty,
-        new System.Windows.Data.Binding(nameof(Icon)) { Source = this, Mode = System.Windows.Data.BindingMode.OneWay });
-
     internal void Auxiliary(bool guide)
     {
         var existing = guide ? help : stats;
@@ -555,7 +543,6 @@ public sealed class MainWindow : Window
             return;
         }
         var w = new Window { Title = guide ? "Solitaire Help" : "Solitaire Statistics", Width = guide ? 600 : 690, Height = guide ? 670 : 490, MinWidth = guide ? 490 : 630, MinHeight = guide ? 380 : 410, Background = TableSurface.Brush("#303030"), Foreground = Foreground };
-        BindIcon(w);
         if (guide)
             help = w;
         else
