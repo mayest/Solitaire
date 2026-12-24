@@ -32,7 +32,7 @@ Save each selection immediately to local per-user preferences outside the checko
 
 Use the [Mac rendering reference](Reference/CardDesigns.png) for comparison. To regenerate it from macOS run `SOLITAIRE_DECK_PREVIEW="$PWD/../Windows/Reference/CardDesigns.png" swift test` in the macOS directory.
 
-Embed the twelve [shared PNGs](../Shared/Decks) as WPF resources by preference value (for example, `japan.png`). Classic and Modern are procedural. Load each sheet on demand, freeze the CroppedBitmap instances and cache recent decks. All sheets are 2172 × 724 pixels. Read adjacent pairs of horizontal edges as left and right. Use `Int32Rect(left + 3, 2, right - left - 6, 720)` for K, Q, J, emblem and back respectively. This skips the dividers. Draw the same back on every hidden card.
+Embed the twelve [shared JPEGs](../Shared/Decks) as WPF resources by preference value (for example, `japan.jpg`). Classic and Modern are procedural. Load each sheet on demand, freeze the CroppedBitmap instances and cache recent decks. All sheets are 2172 × 724 pixels. Read adjacent pairs of horizontal edges as left and right. Use `Int32Rect(left + 3, 2, right - left - 6, 720)` for K, Q, J, emblem and back respectively. This skips the dividers. Draw the same back on every hidden card.
 
 | Sheet | Horizontal edges in pixels |
 | --- | --- |

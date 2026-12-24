@@ -88,3 +88,7 @@ __pycache__/
 secrets.json
 credentials.json
 *.publishsettings
+
+# Local deck masters. Only the quality-80 JPEG sheets ship with the game.
+/Shared/Decks/*.[pP][nN][gG]
+/Solitaire Artwork Originals/

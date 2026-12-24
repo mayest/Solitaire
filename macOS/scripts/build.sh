@@ -13,7 +13,9 @@ cp "$(swift build "${args[@]}" --show-bin-path)/Solitaire" "$app/MacOS/"
 cp scripts/Info.plist "$app/"
 cp ../LICENSE "$app/Resources/LICENSE"
 mkdir -p "$app/Resources/Decks"
-cp ../Shared/Decks/{english,siam,versailles,russia,egypt,china,japan,india,ottoman,scotland,persia,austria}.png "$app/Resources/Decks/"
+# Remove obsolete deck PNGs left by earlier builds.
+rm -f "$app/Resources/Decks/"*.png
+cp ../Shared/Decks/{english,siam,versailles,russia,egypt,china,japan,india,ottoman,scotland,persia,austria}.jpg "$app/Resources/Decks/"
 mkdir -p "$app/Resources/Tutorials"
 cp ../Shared/Tutorials/*.json "$app/Resources/Tutorials/"
 swift scripts/Icon.swift

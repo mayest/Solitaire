@@ -51,11 +51,11 @@ enum Deck: String, CaseIterable {
     #if BUNDLED_LESSONS
       guard
         let url = Bundle.main.url(
-          forResource: rawValue, withExtension: "png", subdirectory: "Decks")
+          forResource: rawValue, withExtension: "jpg", subdirectory: "Decks")
       else { return nil }
     #else
       let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
-        .appending(path: "../../../Shared/Decks/\(rawValue).png").standardizedFileURL
+        .appending(path: "../../../Shared/Decks/\(rawValue).jpg").standardizedFileURL
     #endif
     guard let data = CGImageSourceCreateWithURL(url as CFURL, nil),
       let source = CGImageSourceCreateImageAtIndex(data, 0, nil)
