@@ -178,7 +178,7 @@
    name = "Generate icon and indexed Help";
    shellPath = "/bin/bash";
    shellScript = "bash \"$SRCROOT/Resources.sh\"";
-   inputPaths = ("$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)", "$(SRCROOT)/Resources.sh", "$(SRCROOT)/../scripts/Icon.swift", "$(SRCROOT)/../scripts/build_help.py", "$(SRCROOT)/../scripts/help.css", "$(SRCROOT)/../../Shared/Help/topics.json", );
+   inputPaths = ("$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)", "$(SRCROOT)/Resources.sh", "$(SRCROOT)/../scripts/Icon.swift", "$(SRCROOT)/../scripts/Royal-Siam-KQ.png", "$(SRCROOT)/../scripts/build_help.py", "$(SRCROOT)/../scripts/help.css", "$(SRCROOT)/../../Shared/Help/topics.json", );
    outputPaths = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Solitaire.icns", "$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Solitaire.help", );
    files = ();
    buildActionMask = 2147483647;

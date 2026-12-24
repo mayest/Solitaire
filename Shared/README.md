@@ -2,11 +2,9 @@
 
 Keep platform-independent game conventions and test examples here. Each app implements its own rules and interface. The reference deals contain no player data.
 
-## Next update
+## App icon
 
-- [ ] Use [Royal Siam A](../Windows/Reference/Royal-Siam-KQ.png) as the default app icon on Mac, iPad and Windows. Keep the original icon available.
-- [ ] Add **Match current card design** to Card Designs on Mac and iPad. Follow the Faces selection across all 12 courts. Use the original icon for Classic and Modern. Keep Royal Siam as the default until the player opts in. Windows uses a [fixed icon and optional shortcut icons](../Windows/CARD-DESIGNS.md#app-icon).
-- [ ] Test the running Dock icon on Mac and bundled alternate Home Screen icons on iPad. Verify the iPad system confirmation flow and distribution validation before shipping. Avoid repeated prompts while browsing previews.
+All three apps use [Royal Siam A](../Windows/Reference/Royal-Siam-KQ.png) regardless of the selected card design. Both Mac builds use the [transparent master](../macOS/scripts/Royal-Siam-KQ.png). The [iPad icon](../iPad/Assets.xcassets/AppIcon.appiconset/Solitaire.png) has an opaque background so iPadOS can apply its own mask. Windows also offers [optional shortcut icons](../Windows/CARD-DESIGNS.md#app-icon).
 
 ## FreeCell numbered deals
 
