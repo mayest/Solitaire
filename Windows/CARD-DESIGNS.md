@@ -2,6 +2,16 @@
 
 See [Decks.swift](../macOS/Sources/Solitaire/Decks.swift) for preferences and preview, [Cards.swift](../macOS/Sources/Solitaire/Cards.swift) for drawing, and [Table.swift](../macOS/Sources/Solitaire/Table.swift) for Golf.
 
+## Next update — App icon
+
+Planned for Windows before Microsoft Store submission. The [256 px Royal Siam A reference](Reference/Royal-Siam-KQ.png) shows the approved design. Keep the teal tile, gold borders, King of Spades behind the Queen of Hearts, and inward-facing portraits. Use Royal Siam for the packaged default icon, including the executable, installer and Store assets. Keep the original two-suit artwork available.
+
+Add a keyboard-accessible **App icon** selector to Card Designs. Offer Royal Siam (default), the other 11 courts, Original and **Match current card design**. Store the choice independently in local preferences. Preserve existing face, back and numeral settings on upgrade. Missing or unknown icon preferences fall back to Royal Siam.
+
+In matching mode, follow `Design.Faces` on startup and on `Designs.Changed`. Classic and Modern use Original. Changing only Backs or Thai numerals must leave the icon alone. A fixed choice stays fixed. Reuse `Deck.Panel(0)` and `Deck.Panel(1)` from the existing JPEGs. Mirror the king and render onto a transparent WPF bitmap at the required size. Cache the result by court and size. Avoid shipping full-size copies of every illustration.
+
+Update the main and owned window icons. Keep packaged assets fixed and avoid modifying pinned shortcuts or the installation directory. Explain in Help that the Start menu and pinned icons may retain Royal Siam. Check the installed Store package, taskbar, Alt+Tab and window captions at 100–200% scaling. Test all 14 face selections, independent backs, fixed choices, restart and invalid preferences. Verify that switching icons preserves the active game, timer, undo history and statistics.
+
 ## Interaction checks
 
 Add a palette button beside Statistics and a Card Designs menu item. Offer Ctrl+Shift+Comma if available. Open one modeless window and bring it forward on repeated requests. Keep gameplay and elapsed time running as with Statistics. Use a dark background and a green preview strip. Show K♠, Q♥, J♣, 4♦, a stack of 10♠ over 9♥ over A♠ with only the first two indices exposed, and a face-down card. Each card is 92 × 127 logical units with a 24-unit stack step.

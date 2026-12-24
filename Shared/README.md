@@ -2,6 +2,12 @@
 
 Keep platform-independent game conventions and test examples here. Each app implements its own rules and interface. The reference deals contain no player data.
 
+## Next update
+
+- [ ] Use [Royal Siam A](../Windows/Reference/Royal-Siam-KQ.png) as the default app icon on Mac, iPad and Windows. Keep the original icon available.
+- [ ] Add **Match current card design** to Card Designs. Follow the Faces selection across all 12 courts. Use the original icon for Classic and Modern. Keep Royal Siam as the default until the player opts in. See the [Windows handoff](../Windows/CARD-DESIGNS.md#next-update--app-icon) for the proposed behavior.
+- [ ] Test the running Dock icon on Mac and bundled alternate Home Screen icons on iPad. Verify the iPad system confirmation flow and distribution validation before shipping. Avoid repeated prompts while browsing previews.
+
 ## FreeCell numbered deals
 
 [freecell-1.json](freecell-1.json) gives the starting layout for this app’s deal #1. Columns run left to right. Cards within a column run from the top down to the exposed bottom card. All free cells and foundations start empty.
