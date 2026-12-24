@@ -38,6 +38,7 @@ sealed partial class VisualChecks
             selector.SelectedIndex = i;
             string text = Text();
             string title = (string)selector.SelectedItem;
+            Check(text.Contains(HelpGuide.ReviewRequest) == (title == "Getting started"), "review invitation placement");
             if (title == "Card designs")
             {
                 Check(text.Contains("Change Icon") && !text.Contains("Match current card design"), "shortcut instructions");

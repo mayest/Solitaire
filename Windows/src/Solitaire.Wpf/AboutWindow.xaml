@@ -25,6 +25,7 @@
                 <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/support.html" RequestNavigate="OpenLink">Support</Hyperlink> ·
                 <Hyperlink Foreground="#83DFCA" NavigateUri="https://mayest.github.io/Solitaire/privacy.html" RequestNavigate="OpenLink">Privacy Policy</Hyperlink>
             </TextBlock>
+            <TextBlock x:Name="ReviewText" TextWrapping="Wrap" Margin="0,0,0,16"/>
             <Expander Header="MIT License" Foreground="#F4F1E9">
                 <TextBox x:Name="LicenseText" IsReadOnly="True" TextWrapping="Wrap" Height="168"
                          VerticalScrollBarVisibility="Auto" Margin="0,8,0,0" Padding="10"

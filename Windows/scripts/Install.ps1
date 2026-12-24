@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 $source = (Resolve-Path -LiteralPath $PublishDirectory).Path
 $appName = "Tim’s Royal Solitaire"
 $programRoot = if ($env:ProgramW6432) { $env:ProgramW6432 } else { $env:ProgramFiles }
-$target = Join-Path $programRoot 'Solitaire'
+$target = Join-Path $programRoot $appName
 $shortcut = Join-Path ([Environment]::GetFolderPath('CommonPrograms')) "$appName.lnk"
 $registry = 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\SolitaireWindows'
 if (-not (Test-Path -LiteralPath (Join-Path $source "$appName.exe"))) { throw 'Publish Solitaire.Wpf for win-x64 before installing.' }

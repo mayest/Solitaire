@@ -16,6 +16,7 @@ public partial class AboutWindow : Window
         var version = assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion
             ?? assembly.GetName().Version?.ToString(3);
         VersionLabel.Text = $"Version {version} for Windows";
+        ReviewText.Text = HelpGuide.ReviewRequest;
         using var reader = new StreamReader(assembly.GetManifestResourceStream("Solitaire.License")!);
         var paragraphs = reader.ReadToEnd().Trim().ReplaceLineEndings("\n").Split("\n\n");
         LicenseText.Text = string.Join("\n\n", paragraphs.Select(p => p.Replace('\n', ' ')));

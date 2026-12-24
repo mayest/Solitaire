@@ -7,9 +7,9 @@ Tim’s Royal Solitaire is 100% free and open source. Play eight games on Mac, W
 ## Download Tim’s Royal Solitaire 1.0.0
 
 - **[Download for Mac (.dmg)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-macOS-Universal.dmg)** — macOS 14 or later, Apple silicon or Intel
-- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build19/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
+- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build20/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
 
-See installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build19). The [iPad version](iPad/README.md) currently requires Xcode.
+See installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build20). The [iPad version](iPad/README.md) currently requires Xcode.
 
 ## Bug Reports and Contributions
 

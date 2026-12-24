@@ -9,7 +9,7 @@ desktop, choose one of the 12 courts or Original Solitaire in this folder.
 2. Right-click the desktop shortcut and choose Properties > Shortcut >
    Change Icon > Browse.
 3. Open the Icons folder beside Tim’s Royal Solitaire.exe. By default it is
-   C:\Program Files\Solitaire\Icons.
+   C:\Program Files\Tim’s Royal Solitaire\Icons.
 4. Select an .ico file, choose Open, then OK, Apply and OK.
 
 Choose Royal Siam.ico to restore the default. Leave the icon file in place.

@@ -10,6 +10,8 @@ namespace Solitaire.Wpf;
 
 internal static class HelpGuide
 {
+    internal const string ReviewRequest = "Enjoying Tim’s Royal Solitaire? If you installed it from the Microsoft Store, please consider leaving a rating or review on its Store page.";
+
     sealed record Section(string Heading, string Text, string[]? Items = null);
     sealed record Topic(string Id, string Title, Section[] Sections);
 
@@ -80,6 +82,7 @@ internal static class HelpGuide
                     list.ListItems.Add(new ListItem(new Paragraph(new Run(WindowsText(item))) { Margin = new(0, 0, 0, 4) }));
                 doc.Blocks.Add(list);
             }
+            if (topic.Id == "start") ParagraphText(ReviewRequest);
             if (dock.Children[^1] is FlowDocumentScrollViewer old) dock.Children.Remove(old);
             dock.Children.Add(new FlowDocumentScrollViewer { Document = doc, IsToolBarVisible = false, VerticalScrollBarVisibility = ScrollBarVisibility.Auto });
         }

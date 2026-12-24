@@ -20,7 +20,9 @@ AppPublisher=mayest
 AppPublisherURL=https://github.com/mayest/Solitaire
 AppSupportURL=https://github.com/mayest/Solitaire/issues
 AppUpdatesURL=https://github.com/mayest/Solitaire/releases
-DefaultDirName={autopf}\Solitaire
+DefaultDirName={autopf}\{#ProductName}
+; Keep existing and custom installs in place on ordinary upgrades.
+UsePreviousAppDir=yes
 DefaultGroupName={#ProductName}
 UsePreviousGroup=no
 DisableProgramGroupPage=yes

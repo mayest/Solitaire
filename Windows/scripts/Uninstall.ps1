@@ -4,7 +4,7 @@ param()
 $ErrorActionPreference = 'Stop'
 $appName = "Tim’s Royal Solitaire"
 $programRoot = if ($env:ProgramW6432) { $env:ProgramW6432 } else { $env:ProgramFiles }
-$target = Join-Path $programRoot 'Solitaire'
+$target = Join-Path $programRoot $appName
 $resolved = [IO.Path]::GetFullPath($PSScriptRoot).TrimEnd('\')
 $expected = [IO.Path]::GetFullPath($target).TrimEnd('\')
 if ($resolved -ne $expected -or -not (Test-Path -LiteralPath (Join-Path $target "$appName.exe"))) { throw 'Uninstaller must run from the installed Solitaire directory.' }

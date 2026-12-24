@@ -2,7 +2,7 @@
 
 The C# and WPF app implements all eight games. It uses the shared [tutorial scripts](TUTORIALS.md), [card artwork](CARD-DESIGNS.md), Help topics and reference deals.
 
-Choose **About Solitaire** from the **Options** menu beside **New Deal**, or press **F1** and choose **About**. The dialog shows the installed version, copyright, source repository and full MIT license.
+Choose **About Tim’s Royal Solitaire** from the **Options** menu beside **New Deal**, or press **F1** and choose **About**. The dialog shows the installed version, copyright, source repository and full MIT license. About and the end of Getting started in Help invite Microsoft Store users to rate or review the game. No prompts appear during play.
 
 ## Game rules and strategies
 
@@ -106,11 +106,11 @@ To reproduce the package, install Inno Setup 6.7.4 (or provide its portable comp
 
 This runs the Release build and tests, publishes the self-contained runtime and compiles `installer/Solitaire.iss`. Generated setup and checksum files go to ignored `publish/installer/`. Debug symbols, game data and developer tools are not included. The installer source and build script are committed so future releases can use the same packaging process.
 
-Upgrading keeps the original Solitaire installation folder and local saves. Recreate any personal shortcuts or pins that still point to the old executable.
+New installations default to `C:\Program Files\Tim’s Royal Solitaire`. Inno Setup keeps an existing installation in its current folder during an upgrade. To switch from the old folder, uninstall the previous version through Windows Settings before installing again. Saved games and preferences remain in `%LOCALAPPDATA%\Solitaire`. Recreate any personal shortcuts or pins that still point to the old executable.
 
 ## Application icons
 
-Royal Siam is the permanent application icon. The installer includes all 12 court designs and Original Solitaire in the Icons folder beside Tim’s Royal Solitaire.exe. To change a desktop shortcut, right-click it, select **Properties → Shortcut → Change Icon → Browse**, then choose a file from `C:\Program Files\Solitaire\Icons` and click **Open → OK → Apply**. See the [full instructions](installer/Shortcut%20icons.txt). Windows may retain Royal Siam for Start or taskbar pins.
+Royal Siam is the permanent application icon. The installer includes all 12 court designs and Original Solitaire in the Icons folder beside Tim’s Royal Solitaire.exe. To change a desktop shortcut, right-click it, select **Properties → Shortcut → Change Icon → Browse**, then choose a file from `C:\Program Files\Tim’s Royal Solitaire\Icons` and click **Open → OK → Apply**. See the [full instructions](installer/Shortcut%20icons.txt). Windows may retain Royal Siam for Start or taskbar pins.
 
 Build-Installer.ps1 copies the Royal Siam and original ICO files, renders the other 11 courts from shared JPEGs using the visual checks project, and verifies the icon collection before compiling the installer. The app never edits shortcuts.
 

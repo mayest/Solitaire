@@ -56,6 +56,7 @@ sealed partial class VisualChecks : Application
             about.Show();
             await Task.Delay(250);
             Check(about.VersionLabel.Text.Contains(typeof(AboutWindow).Assembly.GetName().Version!.ToString(3)), "About version");
+            Check(about.ReviewText.Text == HelpGuide.ReviewRequest && about.ReviewText.IsVisible, "About review invitation");
             Check(about.LicenseText.Text.Contains("Permission is hereby granted"), "About license");
             Capture((FrameworkElement)about.Content, "About");
             Descendants(about).OfType<Expander>().Single().IsExpanded = true;
