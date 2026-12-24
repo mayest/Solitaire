@@ -1,18 +1,18 @@
-Customize a Solitaire shortcut
+﻿Customize a Tim’s Royal Solitaire shortcut
 
-Solitaire uses Royal Siam for its windows. To use another picture on your
+Tim’s Royal Solitaire uses Royal Siam for its windows. To use another picture on your
 desktop, choose one of the 12 courts or Original Solitaire in this folder.
 
-1. Close Solitaire. If you need a desktop shortcut, right-click an empty
-   area of the desktop, choose New > Shortcut and browse to Solitaire.exe
-   in the folder above this one. Name the shortcut Solitaire.
+1. Close Tim’s Royal Solitaire. If you need a desktop shortcut, right-click an empty
+   area of the desktop, choose New > Shortcut and browse to Tim’s Royal Solitaire.exe
+   in the folder above this one. Name the shortcut Tim’s Royal Solitaire.
 2. Right-click the desktop shortcut and choose Properties > Shortcut >
    Change Icon > Browse.
-3. Open the Icons folder beside Solitaire.exe. By default it is
+3. Open the Icons folder beside Tim’s Royal Solitaire.exe. By default it is
    C:\Program Files\Solitaire\Icons.
 4. Select an .ico file, choose Open, then OK, Apply and OK.
 
 Choose Royal Siam.ico to restore the default. Leave the icon file in place.
 This changes only the selected shortcut. Windows may retain Royal Siam for
 Start or the taskbar. You can try unpinning and pinning the customized
-shortcut again. Solitaire never changes your pins.
+shortcut again. Tim’s Royal Solitaire never changes your pins.

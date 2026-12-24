@@ -13,7 +13,7 @@ sealed partial class VisualChecks
         window.Show();
         window.Auxiliary(true);
         await Task.Delay(250);
-        var help = Windows.OfType<Window>().Single(w => w.Title == "Solitaire Help");
+        var help = Windows.OfType<Window>().Single(w => w.Title == "Tim’s Royal Solitaire Help");
         ComboBox[] Selectors() => Descendants(help).OfType<ComboBox>().ToArray();
         string Text()
         {

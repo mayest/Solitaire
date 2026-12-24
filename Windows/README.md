@@ -1,4 +1,4 @@
-# Solitaire for Windows
+# Tim’s Royal Solitaire for Windows
 
 The C# and WPF app implements all eight games. It uses the shared [tutorial scripts](TUTORIALS.md), [card artwork](CARD-DESIGNS.md), Help topics and reference deals.
 
@@ -30,7 +30,7 @@ Press **Ctrl+Shift+T** to practice the current game, even on an empty table. In 
 
 Follow the gold outlines, double-click the source or use **Show Me**. **Auto Play** waits nine seconds on the opening and six on later steps. **Pause**, manual navigation and switching away stop playback. **Previous** rewinds one step, **Next** plays it, and **Start Over** resets the lesson. **Escape**, **Exit Tutorial** or **Return to Game** restores the parked game. Practice never updates real results, saves, settings or time.
 
-Windows links the eight UTF-8 files in [Shared/Tutorials](../Shared/Tutorials/) into a Tutorials folder beside Solitaire.exe. All 92 moves are validated against the same rules as regular play. The lessons work offline.
+Windows links the eight UTF-8 files in [Shared/Tutorials](../Shared/Tutorials/) into a Tutorials folder beside Tim’s Royal Solitaire.exe. All 92 moves are validated against the same rules as regular play. The lessons work offline.
 
 ## Build and run
 
@@ -42,10 +42,10 @@ dotnet build Solitaire.slnx -c Release
 dotnet test Solitaire.slnx -c Release --no-build
 dotnet run --project src/Solitaire.Wpf -c Release -- --playtest
 dotnet publish src/Solitaire.Wpf -c Release --no-restore -o publish
-.\publish\Solitaire.exe
+& ".\publish\Tim’s Royal Solitaire.exe"
 ```
 
-The published executable is `Windows/publish/Solitaire.exe`. Keep its companion files together. This is a framework-dependent publish, requiring the .NET 10 Windows Desktop runtime. An optional self-contained publish is `dotnet publish src/Solitaire.Wpf -c Release -r win-x64 --self-contained true -o publish/win-x64`.
+The published executable is `Windows/publish/Tim’s Royal Solitaire.exe`. Keep its companion files together. This is a framework-dependent publish, requiring the .NET 10 Windows Desktop runtime. An optional self-contained publish is `dotnet publish src/Solitaire.Wpf -c Release -r win-x64 --self-contained true -o publish/win-x64`.
 
 ## Projects
 
@@ -106,9 +106,11 @@ To reproduce the package, install Inno Setup 6.7.4 (or provide its portable comp
 
 This runs the Release build and tests, publishes the self-contained runtime and compiles `installer/Solitaire.iss`. Generated setup and checksum files go to ignored `publish/installer/`. Debug symbols, game data and developer tools are not included. The installer source and build script are committed so future releases can use the same packaging process.
 
+Upgrading keeps the original Solitaire installation folder and local saves. Recreate any personal shortcuts or pins that still point to the old executable.
+
 ## Application icons
 
-Royal Siam is the permanent application icon. The installer includes all 12 court designs and Original Solitaire in the Icons folder beside Solitaire.exe. To change a desktop shortcut, right-click it, select **Properties → Shortcut → Change Icon → Browse**, then choose a file from `C:\Program Files\Solitaire\Icons` and click **Open → OK → Apply**. See the [full instructions](installer/Shortcut%20icons.txt). Windows may retain Royal Siam for Start or taskbar pins.
+Royal Siam is the permanent application icon. The installer includes all 12 court designs and Original Solitaire in the Icons folder beside Tim’s Royal Solitaire.exe. To change a desktop shortcut, right-click it, select **Properties → Shortcut → Change Icon → Browse**, then choose a file from `C:\Program Files\Solitaire\Icons` and click **Open → OK → Apply**. See the [full instructions](installer/Shortcut%20icons.txt). Windows may retain Royal Siam for Start or taskbar pins.
 
 Build-Installer.ps1 copies the Royal Siam and original ICO files, renders the other 11 courts from shared JPEGs using the visual checks project, and verifies the icon collection before compiling the installer. The app never edits shortcuts.
 

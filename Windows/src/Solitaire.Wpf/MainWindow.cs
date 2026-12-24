@@ -46,9 +46,9 @@ public sealed class MainWindow : Window
             }
         if (File.Exists(preference) && Enum.TryParse<Kind>(File.ReadAllText(preference), out var saved))
             kind = saved;
-        Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/Solitaire;component/Solitaire.ico"));
+        Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/Tim’s Royal Solitaire;component/Solitaire.ico"));
         visited.Add(kind);
-        Title = visualReview ? "Solitaire · Synthetic review" : "Solitaire";
+        Title = visualReview ? "Tim’s Royal Solitaire · Synthetic review" : "Tim’s Royal Solitaire";
         Width = 1106;
         Height = 844;
         MinWidth = Math.Min(866, SystemParameters.WorkArea.Width);
@@ -123,7 +123,7 @@ public sealed class MainWindow : Window
         right.Children.Add(Button("New Deal", () => NewDeal(), "Ctrl+N"));
         var more = Button("⌄", () => { }, "Options");
         System.Windows.Automation.AutomationProperties.SetName(more, "Options");
-        more.Click += (_, _) => { var menu = new ContextMenu(); void Item(string text, Action action) { var item = new MenuItem { Header = text }; item.Click += (_, _) => action(); menu.Items.Add(item); } Item("Choose Deal…   Ctrl+D", Choose); Item("Restart Deal   Ctrl+R", () => NewDeal(Session.Deal)); Item("End Game", End); if (kind == Kind.Spider) foreach (int n in new[] { 1, 2, 4 }) { int suits = n; Item($"New Spider Deal · {n} suit(s)", () => NewDeal(null, suits)); } else if (Session.Board.Homes.Count > 0) Item((Session.Automatic ? "✓ " : "") + "Auto-move safe cards", () => { Session.Automatic = !Session.Automatic; Save(); }); menu.Items.Add(new Separator()); Item("Card Designs…   Ctrl+Shift+,", ShowDesigns); Item("About Solitaire…", () => About(this)); Item("Exit and save   Alt+F4", Close); menu.PlacementTarget = more; menu.IsOpen = true; };
+        more.Click += (_, _) => { var menu = new ContextMenu(); void Item(string text, Action action) { var item = new MenuItem { Header = text }; item.Click += (_, _) => action(); menu.Items.Add(item); } Item("Choose Deal…   Ctrl+D", Choose); Item("Restart Deal   Ctrl+R", () => NewDeal(Session.Deal)); Item("End Game", End); if (kind == Kind.Spider) foreach (int n in new[] { 1, 2, 4 }) { int suits = n; Item($"New Spider Deal · {n} suit(s)", () => NewDeal(null, suits)); } else if (Session.Board.Homes.Count > 0) Item((Session.Automatic ? "✓ " : "") + "Auto-move safe cards", () => { Session.Automatic = !Session.Automatic; Save(); }); menu.Items.Add(new Separator()); Item("Card Designs…   Ctrl+Shift+,", ShowDesigns); Item("About Tim’s Royal Solitaire…", () => About(this)); Item("Exit and save   Alt+F4", Close); menu.PlacementTarget = more; menu.IsOpen = true; };
         right.Children.Add(more);
         Grid.SetRow(tableArea, 1);
         root.Children.Add(tableArea);
@@ -403,7 +403,7 @@ public sealed class MainWindow : Window
         try { lesson = Tutorial.Load(selected); }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or InvalidDataException)
         {
-            MessageBox.Show(this, $"The {Name(selected)} tutorial is missing or invalid. Reinstall Solitaire to restore the lesson. Your game is unchanged.",
+            MessageBox.Show(this, $"The {Name(selected)} tutorial is missing or invalid. Reinstall Tim’s Royal Solitaire to restore the lesson. Your game is unchanged.",
                 "Cannot open tutorial", MessageBoxButton.OK, MessageBoxImage.Warning);
             return;
         }
@@ -542,7 +542,7 @@ public sealed class MainWindow : Window
             existing.Activate();
             return;
         }
-        var w = new Window { Title = guide ? "Solitaire Help" : "Solitaire Statistics", Width = guide ? 600 : 690, Height = guide ? 670 : 490, MinWidth = guide ? 490 : 630, MinHeight = guide ? 380 : 410, Background = TableSurface.Brush("#303030"), Foreground = Foreground };
+        var w = new Window { Title = guide ? "Tim’s Royal Solitaire Help" : "Tim’s Royal Solitaire Statistics", Width = guide ? 600 : 690, Height = guide ? 670 : 490, MinWidth = guide ? 490 : 630, MinHeight = guide ? 380 : 410, Background = TableSurface.Brush("#303030"), Foreground = Foreground };
         if (guide)
             help = w;
         else
@@ -621,7 +621,7 @@ public sealed class MainWindow : Window
         {
             picker.Width = 165;
             System.Windows.Automation.AutomationProperties.SetName(picker, "Help game");
-            var about = Button("About", () => About(w), "About Solitaire");
+            var about = Button("About", () => About(w), "About Tim’s Royal Solitaire");
             DockPanel.SetDock(about, Dock.Right);
             auxiliaryHeader.Children.Add(about);
             var teach = Button("Show Me How to Play", () => { w.Close(); Teach(selected); });

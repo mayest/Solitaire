@@ -1,25 +1,25 @@
-# Solitaire
+# Tim’s Royal Solitaire
 
-Solitaire is 100% free and open source. Play eight games on Mac, Windows and iPad.
+Tim’s Royal Solitaire is 100% free and open source. Play eight games on Mac, Windows and iPad.
 
 [Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Mac](https://mayest.github.io/Solitaire/mac.html) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
 
-## Download Solitaire 1.0.0
+## Download Tim’s Royal Solitaire 1.0.0
 
 - **[Download for Mac (.dmg)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-macOS-Universal.dmg)** — macOS 14 or later, Apple silicon or Intel
-- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build18/Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
+- **[Download for Windows (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build19/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — Windows 10 or 11, x64
 
-See installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build18). The [iPad version](iPad/README.md) currently requires Xcode.
+See installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build19). The [iPad version](iPad/README.md) currently requires Xcode.
 
 ## Bug Reports and Contributions
 
-Solitaire is provided as a free, open-source application under the MIT License. You are welcome to download, modify, fork and redistribute it in accordance with that license.
+Tim’s Royal Solitaire is provided as a free, open-source application under the MIT License. You are welcome to download, modify, fork and redistribute it in accordance with that license.
 
 Bug reports are welcome through [GitHub Issues](https://github.com/mayest/Solitaire/issues). Please include your operating system, application version, the game you were playing and steps to reproduce the problem. If applicable, include the deal number.
 
 This project is independently maintained and does not currently accept pull requests.
 
-## Playing Solitaire
+## Playing Tim’s Royal Solitaire
 
 Choose a numbered deal, ask for a hint or follow a guided lesson. Each game saves its own board, undo history, clock and results locally. You can switch among 14 face and back designs during play. Rules, strategies and tutorials work offline.
 
@@ -42,7 +42,7 @@ The [overview](docs/index.html), [Mac guide](docs/mac.html), [Windows guide](doc
 
 GitHub Pages publishes `/docs` from `main` with HTTPS enabled. Check the live pages after updates. The gallery shows five cards per design rendered with the Mac app’s SwiftUI `Face` view.
 
-In builds from this branch, open **About Solitaire** on Mac or Windows for the website, support and privacy links. On iPad, open **Solitaire Help → Online** or **About Solitaire**. These links require an internet connection. The game guides and tutorials still work offline.
+In builds from this branch, open the **About** window on Mac or Windows for the website, support and privacy links. On iPad, open **Solitaire Help → Online** or **About Solitaire**. These links require an internet connection. The game guides and tutorials still work offline.
 
 ### Store release checklist
 

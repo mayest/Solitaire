@@ -1,4 +1,4 @@
-#ifndef AppVersion
+﻿#ifndef AppVersion
   #define AppVersion "1.0.0"
 #endif
 #ifndef PublishDirectory
@@ -8,9 +8,11 @@
   #define InstallerOutput SourcePath + "..\publish\installer"
 #endif
 
+#define ProductName "Tim’s Royal Solitaire"
+
 [Setup]
 AppId={{8B614563-C54E-407D-984C-85C5C8111614}
-AppName=Solitaire
+AppName={#ProductName}
 AppVersion={#AppVersion}
 VersionInfoVersion={#AppVersion}
 VersionInfoProductTextVersion={#AppVersion}
@@ -19,16 +21,17 @@ AppPublisherURL=https://github.com/mayest/Solitaire
 AppSupportURL=https://github.com/mayest/Solitaire/issues
 AppUpdatesURL=https://github.com/mayest/Solitaire/releases
 DefaultDirName={autopf}\Solitaire
-DefaultGroupName=Solitaire
+DefaultGroupName={#ProductName}
+UsePreviousGroup=no
 DisableProgramGroupPage=yes
 PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 OutputDir={#InstallerOutput}
-OutputBaseFilename=Solitaire-{#AppVersion}-Windows-x64-Setup
+OutputBaseFilename=Tims-Royal-Solitaire-{#AppVersion}-Windows-x64-Setup
 SetupIconFile=..\src\Solitaire.Wpf\Solitaire.ico
-UninstallDisplayIcon={app}\Solitaire.exe
+UninstallDisplayIcon={app}\{#ProductName}.exe
 LicenseFile=..\..\LICENSE
 Compression=lzma2/normal
 SolidCompression=yes
@@ -39,17 +42,25 @@ Uninstallable=yes
 SetupLogging=yes
 
 [Files]
-Source: "{#PublishDirectory}\*"; DestDir: "{app}"; Excludes: "*.pdb,Solitaire.Wpf.*,Guide.json,custom-back.png,card-designs.json,session.json,playtest.json"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#PublishDirectory}\*"; DestDir: "{app}"; Excludes: "*.pdb,Solitaire.exe,Solitaire.dll,Solitaire.deps.json,Solitaire.runtimeconfig.json,Solitaire.Wpf.*,Guide.json,custom-back.png,card-designs.json,session.json,playtest.json"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 Source: "..\..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE-Solitaire.txt"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\Solitaire"; Filename: "{app}\Solitaire.exe"; WorkingDir: "{app}"
+Name: "{group}\{#ProductName}"; Filename: "{app}\{#ProductName}.exe"; WorkingDir: "{app}"
 
 [Run]
-Filename: "{app}\Solitaire.exe"; Description: "Launch Solitaire"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\{#ProductName}.exe"; Description: "Launch {#ProductName}"; Flags: nowait postinstall skipifsilent
 
 [InstallDelete]
+; Upgrade in place without touching the per-user Solitaire profile.
+Type: files; Name: "{autoprograms}\Solitaire\Solitaire.lnk"
+Type: dirifempty; Name: "{autoprograms}\Solitaire"
+Type: files; Name: "{app}\Solitaire.exe"
+Type: files; Name: "{app}\Solitaire.dll"
+Type: files; Name: "{app}\Solitaire.pdb"
+Type: files; Name: "{app}\Solitaire.deps.json"
+Type: files; Name: "{app}\Solitaire.runtimeconfig.json"
 Type: files; Name: "{app}\Guide.json"
 Type: files; Name: "{app}\Solitaire.Wpf.exe"
 Type: files; Name: "{app}\Solitaire.Wpf.dll"

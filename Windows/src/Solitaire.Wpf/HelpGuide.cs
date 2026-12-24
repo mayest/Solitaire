@@ -19,7 +19,7 @@ internal static class HelpGuide
         new("From the main window", "Return to the table before using these shortcuts. During a walkthrough, press Escape to return to your deal.",
             ["F1 — Help for the current game", "Ctrl+Shift+T — Show Me How to Play",
              "Ctrl+L — Game Library", "Ctrl+I — Statistics", "Ctrl+Shift+Comma — Card Designs",
-             "Alt+F4 — Save and exit Solitaire"]),
+             "Alt+F4 — Save and exit Tim’s Royal Solitaire"]),
         new("Playing a deal", "Use the Options arrow beside New Deal for more choices.",
             ["Ctrl+N — New Deal", "Ctrl+D — Choose Deal", "Ctrl+R — Restart Deal",
              "Ctrl+Z — Undo", "Ctrl+Shift+Z or Ctrl+Y — Redo", "Ctrl+Shift+H — Cycle through hints",
@@ -65,11 +65,11 @@ internal static class HelpGuide
             {
                 ParagraphText("Press Ctrl+Shift+Comma or click Card Designs beside Statistics.");
                 var icons = System.IO.Path.Combine(AppContext.BaseDirectory, "Icons");
-                ParagraphText("Solitaire always uses Royal Siam for its windows. The Windows installer includes 13 optional shortcut icons.");
+                ParagraphText("The app always uses Royal Siam for its windows. The Windows installer includes 13 optional shortcut icons.");
                 ParagraphText($"To customize a desktop shortcut, right-click it and choose Properties → Shortcut → Change Icon → Browse. Choose an .ico file in {icons}, then select Open, OK and Apply. Start and taskbar pins may keep Royal Siam even after repinning.");
             }
             if (topic.Id == "statistics") ParagraphText("Press Ctrl+I to open Statistics. The clock keeps running while Help, Statistics or Card Designs is active, unless the table is paused or minimized.");
-            if (topic.Id == "start") ParagraphText("Solitaire saves locally after moves and when you close the main window (Alt+F4). Open Game Library (Ctrl+L) to resume another game.");
+            if (topic.Id == "start") ParagraphText("Tim’s Royal Solitaire saves locally after moves and when you close the main window (Alt+F4). Open Game Library (Ctrl+L) to resume another game.");
             foreach (var section in topic.Sections)
             {
                 doc.Blocks.Add(new Paragraph(new Run(WindowsText(section.Heading))) { FontWeight = FontWeights.Bold, Margin = new(0, 10, 0, 5) });
@@ -87,7 +87,8 @@ internal static class HelpGuide
         ShowPage();
     }
 
-    static string WindowsText(string text) => text.Replace("{Select}", "Click").Replace("{select}", "click")
+    static string WindowsText(string text) => text.Replace("Solitaire", "Tim’s Royal Solitaire")
+        .Replace("{Select}", "Click").Replace("{select}", "click")
         .Replace("{Double}", "Double-click").Replace("{double}", "double-click")
         .Replace("select All.", "select All suits.")
         .Replace("Auto-move safe cards", "Auto-move safe cards in the Options menu")

@@ -127,7 +127,7 @@ sealed partial class VisualChecks
         Check(w.Session.CanUndo && w.Session == s, "lost undo");
         w.Auxiliary(true);
         await Task.Delay(200);
-        Invoke(Windows.OfType<Window>().Single(x => x.Title == "Solitaire Help"), "Show Me How to Play");
+        Invoke(Windows.OfType<Window>().Single(x => x.Title == "Tim’s Royal Solitaire Help"), "Show Me How to Play");
         await Task.Delay(250);
         Check(View(viewport).Practice.Board.Kind == Kind.Golf, "Help");
         var golf = View(viewport);

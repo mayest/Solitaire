@@ -36,7 +36,7 @@ internal sealed record Deck(string Key, string Title)
                 "scotland" => [0,434,869,1304,1740,2172],
                 _ => [0,434,869,1303,1738,2172]
             };
-            var uri = new Uri($"pack://application:,,,/Solitaire;component/Decks/{Key}.jpg");
+            var uri = new Uri($"pack://application:,,,/Tim’s Royal Solitaire;component/Decks/{Key}.jpg");
             using var stream = Application.GetResourceStream(uri).Stream;
             var sheet = BitmapFrame.Create(stream, BitmapCreateOptions.IgnoreImageCache, BitmapCacheOption.OnLoad);
             if (sheet.PixelWidth != 2172 || sheet.PixelHeight != 724) throw new InvalidDataException("Invalid deck dimensions.");

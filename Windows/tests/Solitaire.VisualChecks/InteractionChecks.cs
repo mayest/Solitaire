@@ -63,7 +63,7 @@ sealed partial class VisualChecks
     void CheckHistoryWindow(MainWindow window, string profile)
     {
         window.Auxiliary(false);
-        var stats = Windows.Cast<Window>().Single(w => w.Title == "Solitaire Statistics");
+        var stats = Windows.Cast<Window>().Single(w => w.Title == "Tim’s Royal Solitaire Statistics");
         stats.UpdateLayout();
         var store = new Store(profile, true);
         var active = window.Session;

@@ -30,10 +30,10 @@ sealed partial class VisualChecks
             dialog!.Close();
             await Task.Delay(120);
         }
-        await Open("{F1}", "Solitaire Help");
+        await Open("{F1}", "Tim’s Royal Solitaire Help");
         await Open("^l", "Game Library");
         await Open("^d", "Choose a deal");
-        await Open("^i", "Solitaire Statistics");
+        await Open("^i", "Tim’s Royal Solitaire Statistics");
         await Open("^+,", "Card Designs");
         await Press("^+t");
         Check(View(viewport).Practice.Board.Kind == Kind.FreeCell, "tutorial");

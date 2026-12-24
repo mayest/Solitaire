@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [string]$Version,
     [string]$IsccPath = 'ISCC.exe'
@@ -19,7 +19,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Release build failed' }
 & dotnet test $solution -c Release --no-build
 if ($LASTEXITCODE -ne 0) { throw 'Tests failed' }
 & dotnet publish $project -c Release -r win-x64 --self-contained true -p:Version=$Version -o $publish
-if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath (Join-Path $publish 'Solitaire.exe'))) { throw 'Publish failed' }
+if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath (Join-Path $publish "Tim’s Royal Solitaire.exe"))) { throw 'Publish failed' }
 $lessons = Get-ChildItem -LiteralPath (Join-Path $windows '..\Shared\Tutorials') -Filter '*.json' -File
 if ($lessons.Count -ne 8) { throw 'Expected one tutorial per game.' }
 foreach ($lesson in $lessons) {
@@ -36,7 +36,7 @@ Copy-Item -LiteralPath (Join-Path $windows 'installer\Shortcut icons.txt') -Dest
 if ($LASTEXITCODE -ne 0) { throw 'Shortcut icon export failed' }
 & $compiler /Q "/DAppVersion=$Version" "/DPublishDirectory=$publish" "/DInstallerOutput=$output" (Join-Path $windows 'installer\Solitaire.iss')
 if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed' }
-$installer = Join-Path $output "Solitaire-$Version-Windows-x64-Setup.exe"
+$installer = Join-Path $output "Tims-Royal-Solitaire-$Version-Windows-x64-Setup.exe"
 $hash = (Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash.ToLowerInvariant()
 $checksum = Join-Path $output 'SHA256SUMS.txt'
 [IO.File]::WriteAllText($checksum, "$hash  $([IO.Path]::GetFileName($installer))`n", [Text.UTF8Encoding]::new($false))

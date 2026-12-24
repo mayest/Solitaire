@@ -13,7 +13,7 @@ sealed partial class VisualChecks : Application
     static int Main(string[] args)
     {
         var app = new VisualChecks();
-        app.Resources.Source = new Uri("pack://application:,,,/Solitaire;component/Styles.xaml");
+        app.Resources.Source = new Uri("pack://application:,,,/Tim’s Royal Solitaire;component/Styles.xaml");
         return app.Run();
     }
 
