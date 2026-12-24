@@ -58,6 +58,12 @@ struct AboutSolitaire: View {
               destination: URL(string: "https://github.com/mayest/Solitaire")!
             )
             .foregroundStyle(.mint)
+            Link(
+              "Rate or review Tim’s Royal Solitaire on the Mac App Store",
+              destination: URL(string: "https://apps.apple.com/app/id6851447066?action=write-review")!
+            )
+            .font(.system(size: 13)).foregroundStyle(.mint)
+            .fixedSize(horizontal: false, vertical: true)
           }
         }
       }.frame(maxWidth: .infinity, minHeight: 150, maxHeight: 150, alignment: .leading)

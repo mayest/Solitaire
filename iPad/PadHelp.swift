@@ -23,9 +23,11 @@ private struct Topic: Decodable, Identifiable {
   struct Paragraph: Decodable {
     let heading, text: String
     let items: [String]?
-    init(_ heading: String, _ text: String) {
+    let link: URL?
+    init(_ heading: String, _ text: String, link: URL? = nil) {
       self.heading = heading
       self.text = text
+      self.link = link
       items = nil
     }
   }
@@ -47,6 +49,9 @@ private struct Topic: Decodable, Identifiable {
       text = text.replacingOccurrences(of: token, with: value)
     }
     var topics = try JSONDecoder().decode([Self].self, from: Data(text.utf8))
+    let review = Paragraph(
+      "App Store", "Rate or review Tim’s Royal Solitaire on the App Store",
+      link: URL(string: "https://apps.apple.com/app/id6851447066?action=write-review"))
     if let i = topics.firstIndex(where: { $0.id == "start" }) {
       topics[i].sections.insert(
         Paragraph(
@@ -58,6 +63,7 @@ private struct Topic: Decodable, Identifiable {
           "Celebrate a win",
           "All eight games celebrate a win before showing your result. See Victory celebrations and Reduce Motion in the Help index to learn how your iPad settings change the animation."
         ))
+      topics[i].sections.append(review)
     }
     topics.append(
       Topic(
@@ -117,6 +123,7 @@ private struct Topic: Decodable, Identifiable {
             "Solitaire for iPad · " + version,
             "Eight solitaire games by Tim Mayes. Your saved deals, preferences and statistics stay on this iPad."
           ),
+          review,
           Paragraph("MIT License", license),
         ]))
     return topics
@@ -181,7 +188,11 @@ struct PadHelp: View {
                 let section = topic.sections[i]
                 VStack(alignment: .leading, spacing: 6) {
                   Text(section.heading).font(.title3.bold()).foregroundStyle(Color.gold)
-                  Text(section.text).lineSpacing(3)
+                  if let link = section.link {
+                    Link(section.text, destination: link).foregroundStyle(.mint)
+                  } else {
+                    Text(section.text).lineSpacing(3)
+                  }
                   if let items = section.items {
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 175), alignment: .leading)]) {
                       ForEach(items, id: \.self) { Text("• " + $0) }

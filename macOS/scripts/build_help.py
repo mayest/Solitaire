@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TITLE = 'Solitaire Help'
+REVIEW_URL = 'https://apps.apple.com/app/id6851447066?action=write-review'
 GAMES = ['freecell', 'klondike', 'spider', 'pyramid', 'tripeaks', 'yukon', 'fortythieves', 'golf']
 GROUPS = [
     ('Learn to play', ['start', 'library', 'tutorials', 'strategy']),
@@ -64,6 +65,8 @@ def render(locale):
             body += f'<h2><a name="{key}-{n}"></a>{escape(section["heading"])}</h2><p>{escape(text)}</p>'
             if 'items' in section:
                 body += '<ul>' + ''.join(f'<li>{escape(item)}</li>' for item in section['items']) + '</ul>'
+        if key == 'start':
+            body += f'<p><a href="{REVIEW_URL}">Rate or review Tim’s Royal Solitaire on the Mac App Store</a></p>'
         if key == 'statistics':
             body += '<p>Statistics opens separately. The clock can run while you view it. Switching to Help Viewer takes Solitaire out of the foreground and stops its clock.</p>'
         related = ['tutorials', 'strategy', 'shortcuts'] if key in GAMES else GAMES
@@ -73,7 +76,7 @@ def render(locale):
     shutil.copyfile(ROOT / 'macOS/scripts/help.css', locale / 'help.css')
     for file in locale.glob('*.html'):
         for target in re.findall(r'href="([^"]+)"', file.read_text()):
-            if not (locale / target).is_file():
+            if target != REVIEW_URL and not (locale / target).is_file():
                 raise ValueError(f'{file} links to missing {target}')
 
 
