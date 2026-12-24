@@ -52,3 +52,23 @@ UNIVERSAL=1 scripts/build.sh
 SOLITAIRE_LESSONS="$PWD/Solitaire.app/Contents/Resources/Tutorials" swift run -c release Checks
 codesign --verify --deep --strict --all-architectures Solitaire.app
 ```
+
+## Mac App Store build
+
+The Store listing name is **Tim’s Royal Solitaire**. Use **8 games. No ads. No tracking.** as the subtitle in App Store Connect. The subtitle is listing metadata only.
+
+Open [SolitaireStore.xcodeproj](Store/SolitaireStore.xcodeproj) in Xcode 16 or newer and select the SolitaireStore scheme. Debug uses the separate `com.tim.solitaire.freecell.storetest` sandbox. Release retains `com.tim.solitaire.freecell`. The Store app saves games in its own container and does not import the standalone build’s files. The standalone build and its signing process remain independent.
+
+The Store target links the local Rules package and compiles the Swift files in Sources/Solitaire. Add new app source files to the Xcode target as well. The resource phase uses the existing Python 3 and Swift generators for indexed Help and the icon. The Store privacy manifest covers app preferences and elapsed time between inputs. Review it when changing API usage.
+
+To make a local, ad hoc signed universal archive from the macOS folder without a developer team, run the following commands.
+
+```sh
+export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+xcodebuild -project Store/SolitaireStore.xcodeproj -scheme SolitaireStore \
+  -destination 'generic/platform=macOS' -archivePath "$PWD/.build/Store.xcarchive" \
+  CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= CODE_SIGN_STYLE=Manual archive
+Store/check-archive.sh "$PWD/.build/Store.xcarchive"
+```
+
+The local check verifies both architectures, signature, sandbox, bundle identity and packaged resources. For distribution, use automatic signing with the appropriate Apple Developer team and omit the local signing overrides. Keep personal signing settings out of Git. Distribution signing and App Store Connect validation are separate steps.

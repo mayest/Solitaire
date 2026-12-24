@@ -14,6 +14,12 @@ The arrow beside **New Deal** offers numbered deals, restarts and game options. 
 
 Your games and history are stored locally, separately from the desktop apps. Leave the app to keep your place. **End Game** clears the deal and records a loss if you confirm after making a move. The clock stops in the background. An active deal resumes timing when you return unless paused. A fresh launch restores the most recent deal and resumes the clock for a game already in progress.
 
+## App Store identity
+
+**Tim’s Royal Solitaire** shares the `com.tim.solitaire.freecell` bundle identifier with the [Mac App Store target](../macOS/Store/Store.xcconfig). App Store Connect lists the iPad version under iOS. The Xcode target supports iPad only.
+
+Starting with iPad build 5, installing on a device with an earlier development build creates a separate app. The new app starts with its own games, preferences and statistics. The two platforms also keep their data separate.
+
 ## Build and test
 
 Open [Solitaire.xcodeproj](Solitaire.xcodeproj) in Xcode. Select the Solitaire scheme and an iPad simulator. For a physical iPad, choose your own development team under Signing & Capabilities. Use your own bundle identifier if required by your team. Install over an existing build with the same identifier and team to retain local games.
