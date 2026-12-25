@@ -88,6 +88,9 @@ article p,table{font-size:15px}
 
 .felt .free{color:var(--gold);margin-bottom:6px;font-weight:650}
 .felt .free a{color:inherit;font-weight:inherit}
+.felt .free span{display:inline-block;max-width:100%;text-wrap:balance}
+.felt .free span a{white-space:nowrap}
+.hero .free span{display:block}
 .felt .terms{margin-bottom:1.3em;color:var(--paper);font-weight:500}
 .felt .terms span{display:inline-block;max-width:100%}
 footer nav{flex-wrap:wrap;justify-content:center}
