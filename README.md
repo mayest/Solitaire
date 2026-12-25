@@ -2,15 +2,16 @@
 
 Tim’s Royal Solitaire is 100% free and open source. Play eight games on Mac, Windows and iPad.
 
-[Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Mac](https://mayest.github.io/Solitaire/mac.html) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
+[Website](https://mayest.github.io/Solitaire/) · [All 14 card designs](https://mayest.github.io/Solitaire/#decks) · [Mac](https://mayest.github.io/Solitaire/mac.html) · [iPad](https://mayest.github.io/Solitaire/ipad.html) · [Windows](https://mayest.github.io/Solitaire/windows.html) · [Support](https://mayest.github.io/Solitaire/support.html) · [Privacy Policy](https://mayest.github.io/Solitaire/privacy.html)
 
 ## Download Tim’s Royal Solitaire 1.0.0
 
 - **[Download for Mac (.dmg)](https://github.com/mayest/Solitaire/releases/download/v1.0.0/Solitaire-1.0.0-macOS-Universal.dmg)** — macOS 14 or later, Apple silicon or Intel
+- **[Get it free on the App Store for iPad](https://apps.apple.com/app/tims-royal-solitaire/id6851447066)** — iPadOS 17 or later
 - **[Get it free from the Microsoft Store](https://apps.microsoft.com/detail/9PGCWJF2PRRX)** — Windows 10 or 11, x64
 - **[Download the Windows installer from GitHub (.exe)](https://github.com/mayest/Solitaire/releases/download/windows-v1.0.0-build20/Tims-Royal-Solitaire-1.0.0-Windows-x64-Setup.exe)** — unsigned, so Windows may show an unknown-publisher warning
 
-For direct GitHub downloads, see installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build20). The [iPad version](iPad/README.md) currently requires Xcode.
+For direct GitHub downloads, see installation instructions, signing notices and checksums for [Mac](https://github.com/mayest/Solitaire/releases/tag/v1.0.0) and [Windows](https://github.com/mayest/Solitaire/releases/tag/windows-v1.0.0-build20).
 
 ## Bug Reports and Contributions
 
@@ -39,7 +40,7 @@ The Mac and iPad apps share Swift game rules and SwiftUI views. The Windows app 
 
 ## Website
 
-The [overview](docs/index.html), [Mac guide](docs/mac.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
+The [overview](docs/index.html), [Mac guide](docs/mac.html), [iPad guide](docs/ipad.html), [Windows guide](docs/windows.html), [support page](docs/support.html) and [privacy policy](docs/privacy.html) are static HTML. Open `docs/index.html` locally to preview. No site build is needed.
 
 GitHub Pages publishes `/docs` from `main` with HTTPS enabled. Check the live pages after updates. The gallery shows five cards per design rendered with the Mac app’s SwiftUI `Face` view.
 
@@ -99,7 +100,7 @@ See the [Windows guide](Windows/README.md) for keyboard, Help and deck checks an
 
 ## Play on iPad
 
-Build the [iPad app](iPad/README.md) in Xcode. Tap the grid to open the Game Library or the graduation cap to try a tutorial. Drag cards or tap a card and its destination. Turn the iPad sideways for wider cards. The question mark opens the current game’s rules and the searchable guide.
+Install the [iPad app from the App Store](https://apps.apple.com/app/tims-royal-solitaire/id6851447066). Tap the grid to open the Game Library or the graduation cap to try a tutorial. Drag cards or tap a card and its destination. Turn the iPad sideways for wider cards. The question mark opens the current game’s rules and the searchable guide.
 
 ## Playing on macOS and Windows
 
