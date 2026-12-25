@@ -88,7 +88,8 @@ article p,table{font-size:15px}
 
 .felt .free{color:var(--gold);margin-bottom:6px;font-weight:650}
 .felt .free a{color:inherit;font-weight:inherit}
-.felt .terms{margin-bottom:18px;color:var(--paper);font-weight:500}
+.felt .terms{margin-bottom:1.3em;color:var(--paper);font-weight:500}
+.felt .terms span{display:inline-block;max-width:100%}
 footer nav{flex-wrap:wrap;justify-content:center}
 .hero p a{color:inherit;text-decoration-color:var(--gold);font-weight:inherit}
 #decks{border-top:1px solid #ccc9ba}
